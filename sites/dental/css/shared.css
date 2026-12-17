@@ -13,3 +13,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid #577082; outline-offs
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Keep feature illustrations inside their existing columns. */
+.obsession-icon-box img { max-width: 100%; height: auto; }
+.mobile-site-nav { display: none; }
+@media (width < 520px) {
+  body { padding-top: 52px; }
+  .mobile-site-nav { display: flex; position: fixed; top: 0; left: 0; z-index: 200; width: 100%; margin: 0; padding: 0; background: #fdfaf7; border-bottom: 1px solid #dbe2e5; }
+  .mobile-site-nav a { display: flex; flex: 1; align-items: center; justify-content: center; min-height: 52px; font-size: 14px; color: #577082; text-decoration: none; }
+  #access-section { scroll-margin-top: 64px; }
+}
+@media (width < 900px) { #access-section table { width: 100%; table-layout: fixed; } #access-section th, #access-section td { padding: 10px 2px; } #access-section tr > :first-child { width: 36%; } .demo-caption, .demo-caption a { color: #fff; } }
+@media (width < 900px) { .contact-area { flex-wrap: wrap; gap: 12px; } .access-webbtn { flex-shrink: 0; min-width: 130px; } .access-webbtn a { white-space: nowrap; } .reception-end { font-size: 12px; } }

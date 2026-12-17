@@ -713,7 +713,7 @@
     display: block;
     line-height: 2;
     text-decoration: none;
-    font-size: 1.7vw;
+    font-size: max(14px, 1.7vw);
     color: #577082;
     transition: 0.5s;
   }
@@ -739,7 +739,7 @@
     text-align: center;
     text-decoration: none;
     color: #577082;
-    font-size: 1.4vw;
+    font-size: max(14px, 1.4vw);
     transition: 0.5s;
   }
 
@@ -773,11 +773,11 @@
   }
 
   .tell-caption {
-    font-size: 1vw;
+    font-size: max(14px, 1vw);
   }
 
   .num {
-    font-size: 1.6vw;
+    font-size: max(14px, 1.6vw);
     letter-spacing: 0.2em;
   }
 
@@ -885,7 +885,7 @@
   .mv-message-box h2 {
     white-space: pre-wrap;
     line-height: 1.7;
-    font-size: 5vw;
+    font-size: max(14px, 5vw);
     font-family: Zen_Kaku_Gothic_New;
     font-weight: 400;
     letter-spacing: 0.1em;
@@ -899,7 +899,7 @@
     margin-right: auto;
     line-height: 1.6;
     white-space: pre-wrap;
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
     font-family: Zen_Kaku_Gothic_New;
     letter-spacing: 0.1em;
     color: #fdfaf7;
@@ -908,7 +908,7 @@
   .policy-secsion h2 {
     margin-bottom: 5%;
     text-align: center;
-    font-size: 3.5vw;
+    font-size: max(14px, 3.5vw);
     font-family: Zen_Kaku_Gothic_New;
     color: #577082;
   }
@@ -936,13 +936,13 @@
 
   .policy-rightbox h3 {
     margin-bottom: 2%;
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
     font-family: Zen_Kaku_Gothic_New;
     color: #474747;
   }
 
   .policy-rightbox p {
-    font-size: 1.6vw;
+    font-size: max(14px, 1.6vw);
     color: #474747;
     line-height: 1.7;
     letter-spacing: 0.1em;
@@ -959,7 +959,7 @@
   .obsession-section h2 {
     margin-bottom: 4%;
     text-align: center;
-    font-size: 3.5vw;
+    font-size: max(14px, 3.5vw);
     font-family: Zen_Kaku_Gothic_New;
     color: #577082;
   }
@@ -987,7 +987,7 @@
   .obsession-title {
     text-align: center;
     line-height: 3;
-    font-size: 2.2vw;
+    font-size: max(14px, 2.2vw);
     font-family: Zen_Kaku_Gothic_New;
     font-weight: 600;
   }
@@ -995,7 +995,7 @@
   .obsession-explanation {
     line-height: 1.7;
     font-weight: 200;
-    font-size: 1.6vw;
+    font-size: max(14px, 1.6vw);
   }
 
   .equipment-section {
@@ -1008,7 +1008,7 @@
 
   .equipment-section h2 {
     text-align: center;
-    font-size: 3.5vw;
+    font-size: max(14px, 3.5vw);
     color: #577082;
     font-family: Zen_Kaku_Gothic_New;
   }
@@ -1042,14 +1042,14 @@
 
   .equipment-rightbox h3 {
     margin-bottom: 8%;
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
     color: #474747;
     font-family: Zen_Kaku_Gothic_New;
   }
 
   .equipment-rightbox p {
     margin-bottom: 8%;
-    font-size: 1.6vw;
+    font-size: max(14px, 1.6vw);
     line-height: 1.7;
     text-align: justify;
   }
@@ -1083,7 +1083,7 @@
 
   .services-section h2 {
     text-align: center;
-    font-size: 3.5vw;
+    font-size: max(14px, 3.5vw);
     color: #577082;
     font-family: Zen_Kaku_Gothic_New;
   }
@@ -1113,7 +1113,7 @@
   .services-title {
     text-align: center;
     line-height: 3;
-    font-size: 2.3vw;
+    font-size: max(14px, 2.3vw);
     font-family: Zen_Kaku_Gothic_New;
     font-weight: 600;
 
@@ -1127,7 +1127,7 @@
   #access-section h2 {
     margin-bottom: 5%;
     text-align: center;
-    font-size: 3.5vw;
+    font-size: max(14px, 3.5vw);
     font-family: Zen_Kaku_Gothic_New;
     color: #577082;
   }
@@ -1157,7 +1157,7 @@
 
   .clinic-name {
     margin-bottom: 6%;
-    font-size: 2.3vw;
+    font-size: max(14px, 2.3vw);
     font-family: Zen_Kaku_Gothic_New;
   }
 
@@ -1177,12 +1177,12 @@
 
   .access-tel {
     margin-top: -3%;
-    font-size: 2vw;
+    font-size: max(14px, 2vw);
     color: #577082;
   }
 
   .access-tel span {
-    font-size: 1vw;
+    font-size: max(14px, 1vw);
   }
 
   .access-webbtn {
@@ -1210,7 +1210,7 @@
     height: 100%;
     padding: 0.8em 0.6em;
     text-decoration: none;
-    font-size: 1.4vw;
+    font-size: max(14px, 1.4vw);
     letter-spacing: 0.1em;
     color: #fdfaf7;
   }
@@ -1253,7 +1253,7 @@
 
   th {
     background-color: #F3F4F5;
-    font-size: 1.4vw;
+    font-size: max(14px, 1.4vw);
     font-weight: 400;
 
   }
@@ -1271,12 +1271,12 @@
   .closed-days {
     margin-top: 1%;
     text-align: right;
-    font-size: 1vw;
+    font-size: max(14px, 1vw);
   }
 
   .reception-end {
     display: block;
-    font-size: 1vw;
+    font-size: max(14px, 1vw);
   }
 
   .access-rightbox {
@@ -1316,7 +1316,7 @@
     text-align: center;
     line-height: 1.2;
     text-decoration: none;
-    font-size: 1.3vw;
+    font-size: max(14px, 1.3vw);
     font-weight: Thin;
     color: #fdfaf7;
 
@@ -1336,7 +1336,7 @@
   #access-section h2 {
     margin-bottom: 5%;
     text-align: center;
-    font-size: 3.5vw;
+    font-size: max(14px, 3.5vw);
     font-family: Zen_Kaku_Gothic_New;
     color: #577082;
   }
@@ -1365,7 +1365,7 @@
 
   .clinic-name {
     margin-bottom: 6%;
-    font-size: 2.8vw;
+    font-size: max(14px, 2.8vw);
     font-family: Zen_Kaku_Gothic_New;
   }
 
@@ -1385,12 +1385,12 @@
   }
 
   .access-tel {
-    font-size: 3vw;
+    font-size: max(14px, 3vw);
     color: #577082;
   }
 
   .access-tel span {
-    font-size: 1.4vw;
+    font-size: max(14px, 1.4vw);
   }
 
   .access-webbtn {
@@ -1418,7 +1418,7 @@
     height: 100%;
     padding: 0.8em 0.6em;
     text-decoration: none;
-    font-size: 1.6vw;
+    font-size: max(14px, 1.6vw);
     letter-spacing: 0.1em;
     color: #fdfaf7;
   }
@@ -1461,7 +1461,7 @@
 
   th {
     background-color: #F3F4F5;
-    font-size: 1.6vw;
+    font-size: max(14px, 1.6vw);
     font-weight: 400;
 
   }
@@ -1479,12 +1479,12 @@
   .closed-days {
     margin-top: 1%;
     text-align: right;
-    font-size: 1.3vw;
+    font-size: max(14px, 1.3vw);
   }
 
   .reception-end {
     display: block;
-    font-size: 1.3vw;
+    font-size: max(14px, 1.3vw);
   }
 
   .access-rightbox {
@@ -1532,7 +1532,7 @@
     text-align: center;
     line-height: 1.2;
     text-decoration: none;
-    font-size: 1.6vw;
+    font-size: max(14px, 1.6vw);
     font-weight: Thin;
     color: #fdfaf7;
 
@@ -1567,7 +1567,7 @@
     display: block;
     line-height: 2;
     text-decoration: none;
-    font-size: 1.5vw;
+    font-size: max(14px, 1.5vw);
     color: #577082;
     transition: 0.5s;
   }
@@ -1593,7 +1593,7 @@
     text-align: center;
     text-decoration: none;
     color: #577082;
-    font-size: 1.2vw;
+    font-size: max(14px, 1.2vw);
     transition: 0.5s;
   }
 
@@ -1627,11 +1627,11 @@
   }
 
   .tell-caption {
-    font-size: 0.8vw;
+    font-size: max(14px, 0.8vw);
   }
 
   .num {
-    font-size: 1.3vw;
+    font-size: max(14px, 1.3vw);
     letter-spacing: 0.2em;
   }
 
@@ -1642,7 +1642,7 @@
   }
 
   .tel_hours {
-    font-size: 1vw;
+    font-size: max(14px, 1vw);
     letter-spacing: 0.02em;
   }
 
@@ -1740,7 +1740,7 @@
   .mv-message-box h2 {
     white-space: pre-wrap;
     line-height: 1.7;
-    font-size: 6vw;
+    font-size: max(14px, 6vw);
     font-family: Zen_Kaku_Gothic_New;
     font-weight: 400;
     letter-spacing: 0.1em;
@@ -1754,7 +1754,7 @@
     margin-right: auto;
     line-height: 1.6;
     white-space: pre-wrap;
-    font-size: 3vw;
+    font-size: max(14px, 3vw);
     font-family: Zen_Kaku_Gothic_New;
     letter-spacing: 0.1em;
     color: #fdfaf7;
@@ -1763,7 +1763,7 @@
   .policy-secsion h2 {
     margin-bottom: 5%;
     text-align: center;
-    font-size: 5vw;
+    font-size: max(14px, 5vw);
     font-family: Zen_Kaku_Gothic_New;
     color: #577082;
   }
@@ -1791,13 +1791,13 @@
 
   .policy-rightbox h3 {
     margin-bottom: 2%;
-    font-size: 4vw;
+    font-size: max(14px, 4vw);
     font-family: Zen_Kaku_Gothic_New;
     color: #474747;
   }
 
   .policy-rightbox p {
-    font-size: 3vw;
+    font-size: max(14px, 3vw);
     text-align: justify;
     color: #474747;
     line-height: 1.7;
@@ -1814,7 +1814,7 @@
   .obsession-section h2 {
     margin-bottom: 8%;
     text-align: center;
-    font-size: 5vw;
+    font-size: max(14px, 5vw);
     font-family: Zen_Kaku_Gothic_New;
     color: #577082;
   }
@@ -1845,7 +1845,7 @@
   .obsession-title {
     text-align: center;
     line-height: 3;
-    font-size: 3.8vw;
+    font-size: max(14px, 3.8vw);
     font-family: Zen_Kaku_Gothic_New;
     font-weight: 600;
   }
@@ -1853,7 +1853,7 @@
   .obsession-explanation {
     line-height: 1.7;
     font-weight: 200;
-    font-size: 3vw;
+    font-size: max(14px, 3vw);
     letter-spacing: 0.08em;
   }
 
@@ -1867,7 +1867,7 @@
 
   .equipment-section h2 {
     text-align: center;
-    font-size: 5vw;
+    font-size: max(14px, 5vw);
     color: #577082;
     font-family: Zen_Kaku_Gothic_New;
   }
@@ -1893,14 +1893,14 @@
   .equipment-rightbox h3 {
     margin-bottom: 6%;
     text-align: center;
-    font-size: 4vw;
+    font-size: max(14px, 4vw);
     color: #474747;
     font-family: Zen_Kaku_Gothic_New;
   }
 
   .equipment-rightbox p {
     margin-bottom: 8%;
-    font-size: 3vw;
+    font-size: max(14px, 3vw);
     line-height: 1.7;
     text-align: justify;
   }
@@ -1934,7 +1934,7 @@
 
   .services-section h2 {
     text-align: center;
-    font-size: 5vw;
+    font-size: max(14px, 5vw);
     color: #577082;
     font-family: Zen_Kaku_Gothic_New;
   }
@@ -1964,7 +1964,7 @@
   .services-title {
     text-align: center;
     line-height: 3;
-    font-size: 4vw;
+    font-size: max(14px, 4vw);
     font-family: Zen_Kaku_Gothic_New;
     font-weight: 600;
 
@@ -1978,7 +1978,7 @@
   #access-section h2 {
     margin-bottom: 5%;
     text-align: center;
-    font-size: 5vw;
+    font-size: max(14px, 5vw);
     font-family: Zen_Kaku_Gothic_New;
     color: #577082;
   }
@@ -2007,7 +2007,7 @@
 
   .clinic-name {
     margin-bottom: 6%;
-    font-size: 4vw;
+    font-size: max(14px, 4vw);
     font-family: Zen_Kaku_Gothic_New;
   }
 
@@ -2027,12 +2027,12 @@
   }
 
   .access-tel {
-    font-size: 4vw;
+    font-size: max(14px, 4vw);
     color: #577082;
   }
 
   .access-tel span {
-    font-size: 2.3vw;
+    font-size: max(14px, 2.3vw);
   }
 
   .access-webbtn {
@@ -2060,7 +2060,7 @@
     height: 100%;
     padding: 0.4em 0.6em;
     text-decoration: none;
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
     letter-spacing: 0.1em;
     color: #fdfaf7;
   }
@@ -2103,7 +2103,7 @@
 
   th {
     background-color: #F3F4F5;
-    font-size: 3vw;
+    font-size: max(14px, 3vw);
     font-weight: 400;
 
   }
@@ -2121,13 +2121,13 @@
   .closed-days {
     margin-top: 1%;
     text-align: right;
-    font-size: 2.3vw;
+    font-size: max(14px, 2.3vw);
     color: #577082;
   }
 
   .reception-end {
     display: block;
-    font-size: 2vw;
+    font-size: max(14px, 2vw);
   }
 
   .access-rightbox {
@@ -2161,7 +2161,7 @@
     text-align: center;
     line-height: 1.2;
     text-decoration: none;
-    font-size: 3vw;
+    font-size: max(14px, 3vw);
     font-weight: Thin;
     color: #fdfaf7;
 
