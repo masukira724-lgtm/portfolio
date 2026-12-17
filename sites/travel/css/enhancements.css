@@ -1,0 +1,34 @@
+/* Shared interaction fixes; the original desktop design is retained. */
+:where(img[width][height]) { height: auto; }
+button.Toggle { padding: 0; border: 0; background: transparent; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; }
+.pull:focus-within .area-sub-ul, .pull.is-open .area-sub-ul { height: auto; padding: 20px 2%; }
+.demo-caption { padding: 1rem; text-align: center; font-size: 12px; line-height: 1.8; }
+.demo-dialog { margin: auto; max-width: min(520px, calc(100% - 32px)); padding: 2rem; border: 1px solid #b08d57; background: #0b1421; color: #e8e2d6; }
+.demo-dialog h2 { font-size: 1.1rem; margin-bottom: 1rem; }
+.demo-dialog p { line-height: 1.8; }
+.demo-dialog button { margin-top: 1rem; padding: .6rem 1.5rem; background: #e8e2d6; color: #0b1421; border: 0; cursor: pointer; }
+.demo-dialog::backdrop { background: #0009; }
+/* At small widths the original navigation had no closed/open presentation. */
+@media (width < 900px) {
+  .Toggle { display: block; z-index: 102; }
+  .Toggle span { border-color: #e8e2d6; }
+  nav.NavMenu { display: block; position: fixed; inset: 0; margin: 0; width: 100%; height: 100dvh; overflow-y: auto; padding: 70px 24px 24px; background: #0b1421; transform: translateX(100%); visibility: hidden; transition: transform .35s; }
+  nav.NavMenu.active { transform: translateX(0); visibility: visible; }
+  nav.NavMenu .main-ul { display: block; }
+  nav.NavMenu .main-ul .main-li { width: 100%; margin: 0; border-bottom: 1px solid #e8e2d633; }
+  nav.NavMenu .main-ul .main-li > a { display: block; padding: 16px 0; font-size: 16px; }
+  nav.NavMenu .area-sub-ul { position: static; width: 100%; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  nav.NavMenu .area-sub-ul .area-sub-li a { padding: 10px 4px; font-size: 13px; white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .highlight-item { opacity: 1; transform: none; }
+}
+
+
+
+body.page-gallery .Toggle:not(.active) span { border-color: #0b1421; }
+
+.portfolio-return { display: inline-block; margin-top: .5rem; color: inherit; text-underline-offset: .2em; }
