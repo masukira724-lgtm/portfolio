@@ -1,0 +1,271 @@
+@charset "UTF-8";
+
+/* Desktop: original layout preserved. */
+@media screen and (min-width: 900px) {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 400;
+    color: #334155;
+    background-color: #FAF9F6;
+  }
+
+  .works-section {
+    width: 70%;
+    margin-top: 10%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .works-section-title {
+    margin-bottom: 14%;
+    padding-bottom: 1%;
+    border-bottom: 1px solid #535D60;
+  }
+
+  .works-section-title h2 {
+    font-size: 2.5vw;
+    font-family: Montserrat;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+
+  }
+
+  .works-section-title .h2-decoration {
+    font-size: 1.1vw;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .works-low {
+    display: flex;
+    margin-bottom: 10%;
+    justify-content: space-between;
+  }
+
+  .low-flexbox {
+    width: 43%;
+  }
+
+  .works-imgbox {
+    overflow: hidden;
+  }
+
+  .low-flexbox a {
+    text-decoration: none;
+    color: #535D60;
+  }
+
+  .low-flexbox  img {
+    width: 100%;
+    transition: 0.5s;
+    vertical-align: bottom;
+  }
+
+  .low-flexbox a:hover {
+    opacity: 0.8;
+  }
+
+  .low-flexbox:hover img {
+      transform: scale(1.1,1.1);
+      transition: 0.5s;
+  }
+
+  .works-tags {
+    display: flex;
+    margin-top: 3%;
+    margin-bottom: 1%;
+  }
+
+  .low-flexbox p {
+    font-size: 1.1vw;
+    letter-spacing: 0.1em;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+}
+
+/* Tablet: original layout preserved. */
+@media screen and (520px <= width < 900px) {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 400;
+    color: #334155;
+    background-color: #FAF9F6;
+  }
+
+  .works-section {
+    width: 90%;
+    margin-top: 10%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .works-section-title {
+    margin-bottom: 14%;
+    padding-bottom: 1%;
+    border-bottom: 1px solid #535D60;
+  }
+
+  .works-section-title h2 {
+    font-size: 2.5vw;
+    font-family: Montserrat;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+
+  }
+
+  .works-section-title .h2-decoration {
+    font-size: 1.4vw;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .works-low {
+    display: flex;
+    margin-bottom: 10%;
+    justify-content: space-between;
+  }
+
+  .low-flexbox {
+    width: 47%;
+  }
+
+  .works-imgbox {
+    overflow: hidden;
+  }
+
+  .low-flexbox a {
+    text-decoration: none;
+    color: #535D60;
+  }
+
+  .low-flexbox  img {
+    width: 100%;
+     transition: 0.5s;
+    vertical-align: bottom;
+  }
+
+  .low-flexbox:hover img {
+      transform: scale(1.1,1.1);
+      transition: 0.5s;
+  }
+
+  .works-tags {
+    display: flex;
+    margin-top: 3%;
+    margin-bottom: 1%;
+  }
+
+  .tag-status {
+    margin-right: 3%;
+  }
+
+  .low-flexbox p {
+    font-size: 1.5vw;
+    letter-spacing: 0.1em;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .low-flexbox a .works-title {
+    font-size: 2.5vw;
+  }
+}
+
+/* Mobile: original layout preserved. */
+@media screen and (width < 520px) {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 400;
+    color: #334155;
+    background-color: #FAF9F6;
+  }
+
+  .works-section {
+    width: 90%;
+    margin-top: 10%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .works-section-title {
+    margin-bottom: 14%;
+    padding-bottom: 1%;
+    border-bottom: 1px solid #535D60;
+  }
+
+  .works-section-title h2 {
+    font-size: 4vw;
+    font-family: Montserrat;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+
+  }
+
+  .works-section-title .h2-decoration {
+    font-size: 2.5vw;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .works-low {
+
+    justify-content: space-between;
+  }
+
+  .low-flexbox {
+    width: 100%;
+    margin-bottom: 10%;
+  }
+
+  .works-imgbox {
+    overflow: hidden;
+  }
+
+  .low-flexbox a {
+    text-decoration: none;
+    color: #535D60;
+  }
+
+  .low-flexbox  img {
+    width: 100%;
+    transition: 0.5s;
+    vertical-align: bottom;
+  }
+
+  .low-flexbox:hover img {
+      transform: scale(1.1,1.1);
+      transition: 0.5s;
+  }
+
+  .works-tags {
+    display: flex;
+    margin-top: 3%;
+    margin-bottom: 1%;
+  }
+
+  .tag-status {
+    margin-right: 3%;
+    font-size: 2.6vw;
+  }
+
+  .tag-category {
+    font-size: 2.6vw;
+  }
+
+  .works-title {
+    font-size: 3.2vw;
+    letter-spacing: 0.1em;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+}

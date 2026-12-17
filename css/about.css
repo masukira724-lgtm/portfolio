@@ -1,0 +1,847 @@
+@charset "UTF-8";
+
+/* Desktop: original layout preserved. */
+@media screen and (min-width: 900px) {
+  *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Noto Sans JP", sans-serif;
+    color: #334155;
+    background-color: #FAF9F6;
+  }
+
+  main {
+      margin-top: 15vh;
+
+  }
+
+  main h2 {
+      width: 60%;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 1.8vw;
+  }
+
+  .h2-decoration {
+      display: block;
+      font-family: 'Tenor Sans', serif;
+      font-size: 1.1vw;
+      color: #94A3B8;
+      letter-spacing: 0.1em;
+  }
+
+  .profile-box {
+      display: flex;
+      width: 60%;
+      margin-top: 5%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-bottom: 7%;
+  }
+
+  .profile-left-box {
+      width: 30%;
+  }
+
+  .profile-rigtht-box {
+      width: 70%;
+  }
+
+  .profile-rigtht-box h4 {
+      font-size: 1.8vw;
+      font-weight: 600;
+  }
+
+  .profile-rigtht-box h4 span {
+      margin-left: 1em;
+      font-size: 0.9vw;
+      color: #94A3B8;
+  }
+
+  .profile-job-title {
+     line-height: 2;
+     font-size: 0.9vw;
+     color: #94A3B8;
+  }
+
+  .profile-flex-container {
+      display: flex;
+      align-items: flex-start;
+      gap: 40px;
+      margin-top: 4%;
+
+  }
+
+  .profile-text {
+      width: 60%;
+
+  }
+
+  .profile-image {
+      width: 40%;
+      aspect-ratio: 3 / 4;
+
+      border-radius: 4px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+  }
+
+  .profile-text p {
+      font-size: 1.0vw;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      color: #333;
+  }
+
+  .profile-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+
+      object-position: right center;
+      display: block;
+  }
+
+  .skill-box {
+      display: flex;
+      width: 60%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 5%;
+      padding-bottom: 5%;
+  }
+
+  .skill-left-box {
+       width: 30%;
+
+  }
+
+  .skill-rigtht-box {
+      width: 70%;
+  }
+
+  .skill-topbox, .skill-bottombox {
+      display: flex;
+
+      gap: 2%;
+      width: 100%;
+  }
+
+  .skill-topbox {
+      margin-bottom: 2%;
+  }
+
+  .skill-item {
+
+      width: 23.5%;
+      line-height: 3;
+      text-align: center;
+      border: 1px solid #E0E0E0;
+      font-size: 1vw;
+  }
+
+  .skill-bottombox {
+      display: flex;
+  }
+
+  .strengths-box {
+      display: flex;
+      width: 60%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 5%;
+      padding-bottom: 5%;
+
+  }
+
+  .strengths-left-box {
+      width: 30%;
+  }
+
+  .strengths-right-box {
+      width: 70%;
+  }
+
+  .strengths-contents {
+      margin-bottom: 10%;
+  }
+
+  .strengths-title {
+      display: flex;
+      width: 100%;
+      align-items: center;
+  }
+
+  .strengths-title h4 {
+      display: flex;
+      width: 100%;
+      align-items: flex-end;
+      font-size: 1.3vw;
+      margin-bottom: 3%;
+      font-weight: 600;
+  }
+
+  .strengths-title h4 span {
+      margin-right: 2%;
+      font-family: 'Tenor Sans', serif;
+      font-size: 2vw;
+      line-height: 0.8;
+      color: #94A3B8;
+
+      font-weight: 400;
+  }
+
+  .strengths-contents p {
+      line-height: 1.8;
+      font-size: 1vw;
+  }
+
+  .mystory-box {
+      display: flex;
+      width: 60%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 5%;
+      padding-bottom: 5%;
+      justify-content: space-between;
+  }
+
+  .mystory-left-box {
+      width: 30%;
+  }
+
+  .mystory-title {
+      position: sticky;
+  }
+
+  h3 {
+      font-size: 1.5vw;
+  }
+
+  .h3-decoration {
+      display: block;
+      margin-bottom: 2%;
+      font-family: 'Tenor Sans', serif;
+      font-size: 0.8vw;
+      color: #94A3B8;
+      letter-spacing: 0.1em;
+
+  }
+
+  .mystory-right-box {
+      width: 70%;
+      border-left: 1px solid #dcd6d0;
+      padding-left: 40px;
+      position: relative;
+  }
+
+  .timeline-item {
+      position: relative;
+      margin-bottom: 60px;
+  }
+
+  .timeline-item:last-child {
+      margin-bottom: 0;
+  }
+
+  .timeline-dot {
+      position: absolute;
+      left: -45.5px;
+      top: 8px;
+      width: 10px;
+      height: 10px;
+      background-color: #333;
+      border-radius: 50%;
+  }
+
+  .timeline-year {
+      font-size: 0.9rem;
+      color: #888;
+      margin-bottom: 10px;
+      font-weight: 500;
+  }
+
+  .timeline-content h4 {
+      font-size: 1.3vw;
+      margin-bottom: 1%;
+      font-weight: 600;
+  }
+
+  .timeline-content p {
+      margin-top: 2%;
+      margin-bottom: 6%;
+      line-height: 1.7;
+      font-size: 1vw;
+  }
+}
+
+/* Tablet: original layout preserved. */
+@media screen and (520px <= width < 900px) {
+  *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Noto Sans JP", sans-serif;
+    color: #334155;
+    background-color: #FAF9F6;
+  }
+
+  main {
+      margin-top: 15vh;
+
+  }
+
+  main h2 {
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 3.2vw;
+  }
+
+  .h2-decoration {
+      display: block;
+      font-family: 'Tenor Sans', serif;
+      font-size: 1.8vw;
+      color: #94A3B8;
+      letter-spacing: 0.1em;
+  }
+
+  .profile-box {
+      display: flex;
+      width: 90%;
+      margin-top: 5%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-bottom: 7%;
+  }
+
+  .profile-left-box {
+      width: 30%;
+  }
+
+  .profile-rigtht-box {
+      width: 70%;
+  }
+
+  .profile-rigtht-box h4 {
+      font-size: 2vw;
+      font-weight: 600;
+  }
+
+  .profile-rigtht-box h4 span {
+      margin-left: 1em;
+      font-size: 1.4vw;
+      color: #94A3B8;
+  }
+
+  .profile-job-title {
+     line-height: 2;
+     font-size: 1.4vw;
+     color: #94A3B8;
+  }
+
+  .profile-flex-container {
+      display: flex;
+      align-items: flex-start;
+      gap: 40px;
+      margin-top: 4%;
+
+  }
+
+  .profile-text {
+      width: 60%;
+
+  }
+
+  .profile-image {
+      width: 40%;
+      aspect-ratio: 3 / 4;
+
+      border-radius: 4px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+  }
+
+  .profile-text p {
+      font-size: 1.5vw;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      color: #333;
+  }
+
+  .profile-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+
+      object-position: right center;
+      display: block;
+  }
+
+  .skill-box {
+      display: flex;
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 5%;
+      padding-bottom: 5%;
+  }
+
+  .skill-left-box {
+       width: 30%;
+
+  }
+
+  .skill-rigtht-box {
+      width: 70%;
+  }
+
+  .skill-topbox, .skill-bottombox {
+      display: flex;
+
+      gap: 2%;
+      width: 100%;
+  }
+
+  .skill-topbox {
+      margin-bottom: 2%;
+  }
+
+  .skill-item {
+
+      width: 23.5%;
+      line-height: 3;
+      text-align: center;
+      border: 1px solid #E0E0E0;
+      font-size: 1.5vw;
+  }
+
+  .skill-bottombox {
+      display: flex;
+  }
+
+  .strengths-box {
+      display: flex;
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 5%;
+      padding-bottom: 5%;
+
+  }
+
+  .strengths-left-box {
+      width: 30%;
+  }
+
+  .strengths-right-box {
+      width: 70%;
+  }
+
+  .strengths-contents {
+      margin-bottom: 10%;
+  }
+
+  .strengths-title {
+      display: flex;
+      width: 100%;
+      align-items: center;
+  }
+
+  .strengths-contents h4 {
+      display: flex;
+      width: 100%;
+      align-items: flex-end;
+      font-size: 2vw;
+      margin-bottom: 3%;
+      font-weight: 600;
+
+  }
+
+  .strengths-contents h4 span {
+      margin-right: 2%;
+      font-family: 'Tenor Sans', serif;
+      font-size: 3vw;
+      line-height: 1;
+      color: #94A3B8;
+
+      font-weight: 400;
+  }
+
+  .strengths-contents p {
+      line-height: 1.8;
+      font-size: 1.5vw;
+  }
+
+  .mystory-box {
+      display: flex;
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 5%;
+      padding-bottom: 5%;
+      justify-content: space-between;
+  }
+
+  .mystory-left-box {
+      width: 30%;
+  }
+
+  .mystory-title {
+      position: sticky;
+  }
+
+  h3 {
+      font-size: 2.5vw;
+  }
+
+  .h3-decoration {
+      display: block;
+      margin-bottom: 2%;
+      font-family: 'Tenor Sans', serif;
+      font-size: 1.4vw;
+      color: #94A3B8;
+      letter-spacing: 0.1em;
+
+  }
+
+  .mystory-right-box {
+      width: 70%;
+      border-left: 1px solid #dcd6d0;
+      padding-left: 40px;
+      position: relative;
+  }
+
+  .timeline-item {
+      position: relative;
+      margin-bottom: 60px;
+  }
+
+  .timeline-item:last-child {
+      margin-bottom: 0;
+  }
+
+  .timeline-dot {
+      position: absolute;
+      left: -45.5px;
+      top: 8px;
+      width: 10px;
+      height: 10px;
+      background-color: #333;
+      border-radius: 50%;
+  }
+
+  .timeline-year {
+      font-size: 0.9rem;
+      color: #888;
+      margin-bottom: 10px;
+      font-weight: 500;
+  }
+
+  .timeline-content h4 {
+      font-size: 2vw;
+      margin-bottom: 1%;
+      font-weight: 600;
+  }
+
+  .timeline-content p {
+      margin-top: 2%;
+      margin-bottom: 6%;
+      line-height: 1.7;
+      font-size: 1.5vw;
+  }
+}
+
+/* Mobile: original layout preserved. */
+@media screen and (width < 520px) {
+  *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Noto Sans JP", sans-serif;
+    color: #334155;
+    background-color: #FAF9F6;
+  }
+
+  main {
+      margin-top: 15vh;
+
+  }
+
+  main h2 {
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 4vw;
+  }
+
+  .h2-decoration {
+      display: block;
+      font-family: 'Tenor Sans', serif;
+      font-size: 3vw;
+      color: #94A3B8;
+      letter-spacing: 0.1em;
+  }
+
+  .profile-box {
+
+      width: 90%;
+      margin-top: 5%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-bottom: 7%;
+  }
+
+  .profile-left-box {
+      width: 100%;
+  }
+
+  h3 {
+      font-size: 3.5vw;
+  }
+
+  .h3-decoration {
+      display: block;
+      margin-bottom: 2%;
+      font-family: 'Tenor Sans', serif;
+      font-size: 2.4vw;
+      color: #94A3B8;
+      letter-spacing: 0.1em;
+
+  }
+
+  .profile-rigtht-box {
+      width: 100%;
+  }
+
+  .profile-rigtht-box h4 {
+      margin-top: 8%;
+      font-size: 3.4vw;
+      font-weight: 600;
+  }
+
+  .profile-rigtht-box h4 span {
+      margin-left: 1em;
+      font-size: 2.5vw;
+      color: #94A3B8;
+  }
+
+  .profile-job-title {
+     line-height: 2;
+     font-size: 2.2vw;
+     color: #94A3B8;
+  }
+
+  .profile-flex-container {
+      align-items: flex-start;
+      margin-top: 4%;
+  }
+
+  .profile-text {
+      width: 100%;
+      font-size: 2.7vw
+  }
+
+  .profile-image {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+
+      border-radius: 4px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+  }
+
+  .profile-text p {
+      font-size: 2.7vw;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      color: #333;
+  }
+
+  .profile-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+
+      display: block;
+  }
+
+  .skill-box {
+
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 5%;
+      padding-bottom: 5%;
+  }
+
+  .skill-left-box {
+       width: 30%;
+       margin-left: auto;
+       margin-right: auto;
+  }
+
+  .skill-rigtht-box {
+      margin-top: 7%;
+      width: 100%;
+  }
+
+  .skill-topbox, .skill-bottombox {
+      display: flex;
+
+      gap: 2%;
+      width: 100%;
+  }
+
+  .skill-topbox p, .skill-bottombox p {
+      font-size: 2.7vw;
+  }
+  .skill-topbox {
+      margin-bottom: 2%;
+  }
+
+  .skill-item {
+
+      width: 23.5%;
+      line-height: 3;
+      text-align: center;
+      border: 1px solid #E0E0E0;
+      font-size: 1vw;
+  }
+
+  .skill-bottombox {
+      display: flex;
+  }
+
+  .strengths-box {
+
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 5%;
+      padding-bottom: 5%;
+
+  }
+
+  .strengths-left-box {
+      width: 30%;
+      margin-left: auto;
+       margin-right: auto;
+  }
+
+  .strengths-right-box {
+      margin-top: 7%;
+      width: 100%;
+  }
+
+  .strengths-contents {
+      margin-bottom: 10%;
+  }
+
+  .strengths-title {
+      display: flex;
+      width: 100%;
+      align-items: center;
+  }
+
+  .strengths-contents h4 {
+      display: flex;
+      width: 100%;
+      align-items: flex-end;
+      font-size: 3vw;
+      margin-bottom: 3%;
+      font-weight: 600;
+  }
+
+  .strengths-contents h4 span {
+      margin-right: 2%;
+      font-family: 'Tenor Sans', serif;
+      font-size: 3.4vw;
+      line-height: 1;
+      color: #94A3B8;
+
+      font-weight: 400;
+  }
+
+  .strengths-contents p {
+      line-height: 1.8;
+      font-size: 2.5vw;
+  }
+
+  .mystory-box {
+
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 5%;
+      padding-bottom: 5%;
+      justify-content: space-between;
+  }
+
+  .mystory-left-box {
+      width: 30%;
+      margin-left: auto;
+       margin-right: auto;
+  }
+
+  .mystory-title {
+      position: sticky;
+  }
+
+  .mystory-right-box {
+      width: 90%;
+      margin-top: 8%;
+      border-left: 1px solid #dcd6d0;
+      padding-left: 40px;
+      position: relative;
+  }
+
+  .timeline-item {
+      position: relative;
+      margin-bottom: 60px;
+  }
+
+  .timeline-item:last-child {
+      margin-bottom: 0;
+  }
+
+  .timeline-dot {
+      position: absolute;
+      left: -45.5px;
+      top: 8px;
+      width: 10px;
+      height: 10px;
+      background-color: #333;
+      border-radius: 50%;
+  }
+
+  .timeline-year {
+      font-size: 0.9rem;
+      color: #888;
+      margin-bottom: 10px;
+      font-weight: 500;
+  }
+
+  .timeline-content h4 {
+      font-size: 3vw;
+      margin-bottom: 1%;
+      font-weight: 600;
+  }
+
+  .timeline-content p {
+      margin-top: 2%;
+      margin-bottom: 6%;
+      line-height: 1.7;
+      font-size:2.51vw;
+  }
+}

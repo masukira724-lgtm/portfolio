@@ -1,0 +1,950 @@
+@charset "UTF-8";
+
+/* Desktop: original layout preserved. */
+@media screen and (min-width: 900px) {
+  *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  html {
+      scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Noto Sans JP", sans-serif;
+    color: #334155;
+    background-color: #FAF9F6;
+  }
+
+  .main-visual {
+      display: flex;
+      position: relative;
+      height: 45vw;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #fcfaf5 0%, #f1f3f5 100%);
+  }
+
+  .mv-box {
+      display: flex;
+      max-width: 100%;
+  }
+
+  .scroll {
+    position: absolute;
+    right: 10%;
+    bottom: -10px;
+    z-index: 10;
+  }
+
+  .scroll-text {
+    color: #334155;
+    font-size: 1.1vw;
+    text-align: center;
+    transform: rotate(90deg);
+  }
+
+  .scroll-border {
+    position: relative;
+    top: 20px;
+    width: 100%;
+    height: 100px;
+    overflow: hidden;
+  }
+
+  .scroll-border::before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 40px;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #334155;
+    animation: scrollbar 2.0s ease-in-out infinite;
+    margin: auto;
+  }
+
+  @keyframes scrollbar {
+    0% {
+      height: 0;
+      top: 0;
+    }
+    30% {
+      height: 100%;
+    }
+    100% {
+      top: 100%;
+    }
+  }
+
+  .vertical-label {
+      margin-right: 5vw;
+      writing-mode: vertical-lr;
+      letter-spacing: 0.5em;
+      font-size: 1.3vw;
+      color: rgb(148 163 184 / 50%);
+  }
+
+  h2 {
+      font-size: 4vw;
+      line-height: 1.8;
+      white-space: pre-wrap;
+      font-family: 'Tenor Sans', serif;
+  }
+
+  .mv-sub {
+      line-height: 3;
+      font-size: 1.2vw;
+      letter-spacing: 0.4em;
+      color: #94A3B8;
+  }
+
+  .skill-box {
+      width: 70%;
+      margin-top: 7%;
+      margin-left: auto;
+      margin-right: auto;
+      margin-bottom: 7%;
+  }
+
+  h3 {
+      text-align: center;
+      font-size: 1.5vw;
+  }
+
+  .h3-decoration {
+      display: block;
+      line-height: 3;
+      font-family: 'Tenor Sans', serif;
+      font-size: 0.8vw;
+      color: #94A3B8;
+      letter-spacing: 0.1em;
+  }
+
+  .skill-container {
+      display: flex;
+      margin-top: 3%;
+      gap: 5%;
+  }
+
+  .skill-card {
+      width: 30%;
+      padding-top: 2%;
+      padding-bottom: 2%;
+  }
+
+  .skill-iconbox {
+      text-align: center;
+
+  }
+  .fa-brands {
+      font-size: 4vw;
+  }
+
+  .skill-container h4 {
+      text-align: center;
+      font-size: 1.4vw;
+      line-height: 3;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+  }
+
+  .skill-container p {
+      line-height: 1.7;
+      font-size: 1vw;
+  }
+
+  .design-work-box {
+      margin-bottom: 7%;
+  }
+
+  .works-inner {
+      width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+  }
+
+  .works-container {
+      display: flex;
+      margin-top: 4%;
+      gap: 5%;
+  }
+
+  .works-card {
+      width: 30%;
+
+  }
+
+  .works-card a {
+      text-decoration: none;
+      color: #334155;
+  }
+
+  .works-card-img {
+      margin-bottom: 4%;
+      background-color: antiquewhite;
+      overflow: hidden;
+  }
+
+  .works-card-img img {
+      width: 100%;
+      vertical-align: bottom;
+      transition: 0.5s;
+  }
+
+  .works-card:hover img {
+      transform: scale(1.1,1.1);
+      transition: 0.5s;
+  }
+
+  .works-tags {
+      display: flex;
+      gap: 5%;
+  }
+
+  .tag-status {
+      margin-bottom: 4%;
+      padding: 1% 2%;
+      border-radius: 30%;
+      font-size: 1vw;
+      background-color: #DDDACE;
+  }
+
+  .tag-category {
+      padding: 2%;
+      font-size: 1vw;
+  }
+
+  .works-card h4 {
+      font-size: 1.3vw;
+  }
+
+  .more-btn {
+      width: 16%;
+      margin-top: 4%;
+      margin-left: auto;
+      text-align: center;
+      border: 1px solid #334155;
+  }
+
+  .more-btn a {
+      display: block;
+      line-height: 2.4;
+      color: #334155;
+      transition: 0.5s;
+      text-decoration: none;
+  }
+
+  .more-btn a:hover {
+     background-color: #334155;
+      color: #FAF9F6;
+      transition: 0.5s;
+
+  }
+
+  .slide-box {
+      position: relative;
+      width: 100%;
+      height: 20vw;
+      margin-top: 5%;
+      overflow: hidden;
+  }
+
+  .slide-box:hover .image-frame {
+  	animation-play-state: paused;
+
+  }
+
+  .image-frame {
+      position: absolute;
+  	top: 0;
+      display: flex;
+      width: 378vw;
+  	height: 20vw;
+      animation: move 20s linear infinite;
+      transform: translateX(0vw);
+  }
+
+  @keyframes move {
+      100% {
+          transform: translateX(-189vw);
+      }
+  }
+
+  .image-frame div {
+      width: 20vw;
+  	margin-right: 1vw;
+  }
+
+  .image-frame div img {
+  	width: 100%;
+  	border-radius: 1vw;
+  }
+
+  .photography-box {
+      margin-bottom: 7%;
+  }
+
+  .photo-inner {
+      width: 70%;
+      margin-left: auto;
+      margin-right: auto;
+  }
+
+  .photo-container {
+      display: flex;
+      margin-top: 4%;
+      gap: 5%;
+  }
+
+  .photo-card {
+      width: 30%;
+  }
+
+  .photo-card-img  img {
+      width: 100% ;
+  }
+
+  .photo-more {
+      width: 70%;
+      margin-top: 2%;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: right;
+      background-color: red;
+  }
+}
+
+/* Tablet: original layout preserved. */
+@media screen and (520px <= width < 900px) {
+  *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  html {
+      scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Noto Sans JP", sans-serif;
+    color: #334155;
+
+  }
+
+  .main-visual {
+      display: flex;
+      position: relative;
+      height: 60vw;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #fcfaf5 0%, #f1f3f5 100%);
+  }
+
+  .mv-box {
+      display: flex;
+      width: 100%;
+  }
+
+  .vertical-label {
+      margin-right: 5vw;
+      writing-mode: vertical-lr;
+      letter-spacing: 0.5em;
+      font-size: 1.6vw;
+      color: rgb(148 163 184 / 50%);
+  }
+
+  h2 {
+      font-size: 4.5vw;
+      line-height: 1.8;
+      white-space: pre-wrap;
+      font-family: 'Tenor Sans', serif;
+      color: red;
+  }
+
+  .mv-sub {
+      line-height: 3;
+      font-size: 1.4vw;
+      letter-spacing: 0.4em;
+      color: #94A3B8;
+  }
+
+  .scroll {
+    position: absolute;
+    right: 10%;
+    bottom: 10px;
+    z-index: 10;
+  }
+
+  .scroll-text {
+    color: #334155;
+    font-size: 1.3vw;
+    text-align: center;
+    transform: rotate(90deg);
+  }
+
+  .scroll-border {
+    position: relative;
+    top: 20px;
+    width: 100%;
+    height: 100px;
+    overflow: hidden;
+  }
+
+  .scroll-border::before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 40px;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #334155;
+    animation: scrollbar 2.0s ease-in-out infinite;
+    margin: auto;
+  }
+
+  @keyframes scrollbar {
+    0% {
+      height: 0;
+      top: 0;
+    }
+    30% {
+      height: 100%;
+    }
+    100% {
+      top: 100%;
+    }
+  }
+
+  .skill-box {
+      width: 90%;
+      margin-top: 7%;
+      margin-left: auto;
+      margin-right: auto;
+      margin-bottom: 7%;
+  }
+
+  h3 {
+      text-align: center;
+      font-size: 2.5vw;
+  }
+
+  .h3-decoration {
+      display: block;
+      line-height: 3;
+      font-family: 'Tenor Sans', serif;
+      font-size: 1.4vw;
+      color: #94A3B8;
+      letter-spacing: 0.1em;
+  }
+
+  .skill-container {
+      display: flex;
+      margin-top: 3%;
+      gap: 5%;
+  }
+
+  .skill-card {
+      width: 30%;
+      padding-top: 2%;
+      padding-bottom: 2%;
+  }
+
+  .skill-iconbox {
+      text-align: center;
+
+  }
+
+  .skill-container h4 {
+      text-align: center;
+      font-size: 1.8vw;
+      line-height: 3;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+  }
+
+  .skill-container p {
+      line-height: 1.7;
+      font-size: 1.5vw;
+  }
+
+  .design-work-box {
+      margin-bottom: 7%;
+  }
+
+  .works-inner {
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+  }
+
+  .works-container {
+      display: flex;
+      margin-top: 4%;
+      gap: 5%;
+  }
+
+  .works-card {
+      width: 30%;
+
+  }
+
+  .works-card a {
+      text-decoration: none;
+      color: #334155;
+  }
+
+  .works-card-img {
+      margin-bottom: 4%;
+      background-color: antiquewhite;
+      overflow: hidden;
+  }
+
+  .works-card-img img {
+      width: 100%;
+      vertical-align: bottom;
+      transition: 0.5s;
+  }
+
+  .works-card:hover img {
+      transform: scale(1.1,1.1);
+      transition: 0.5s;
+  }
+
+  .works-tags {
+      display: flex;
+      gap: 5%;
+  }
+
+  .tag-status {
+      margin-bottom: 4%;
+      padding: 1% 2%;
+      border-radius: 30%;
+      font-size: 1.4vw;
+      background-color: #DDDACE;
+  }
+
+  .tag-category {
+      padding: 2%;
+      font-size: 1.4vw;
+  }
+
+  .works-card h4 {
+      font-size: 1.8vw;
+  }
+
+  .more-btn {
+      width: 16%;
+      margin-top: 4%;
+      margin-left: auto;
+      text-align: center;
+      border: 1px solid #334155;
+  }
+
+  .more-btn a {
+      display: block;
+      line-height: 2.4;
+      color: #334155;
+      transition: 0.5s;
+      text-decoration: none;
+      font-size: 2vw;
+  }
+
+  .more-btn a:hover {
+      background-color: #DDDACE;
+      transition: 0.5s;
+
+  }
+
+  .slide-box {
+      position: relative;
+      width: 100%;
+      height: 20vw;
+      margin-top: 10%;
+      overflow: hidden;
+  }
+
+  .slide-box:hover .image-frame {
+  	animation-play-state: paused;
+
+  }
+
+  .image-frame {
+      position: absolute;
+  	top: 0;
+      display: flex;
+      width: 558vw;
+  	height: 20vw;
+      animation: move 20s linear infinite;
+      transform: translateX(0vw);
+  }
+
+  @keyframes move {
+      100% {
+          transform: translateX(-279vw);
+      }
+  }
+
+  .image-frame div {
+      width: 30vw;
+  	margin-right: 1vw;
+  }
+
+  .image-frame div img {
+  	width: 100%;
+  	border-radius: 1vw;
+  }
+
+  .photography-box {
+      margin-bottom: 7%;
+  }
+
+  .photo-inner {
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+  }
+
+  .photo-container {
+      display: flex;
+      margin-top: 4%;
+      gap: 5%;
+  }
+
+  .photo-card {
+      width: 30%;
+  }
+
+  .photo-card-img  img {
+      width: 100% ;
+  }
+}
+
+/* Mobile: original layout preserved. */
+@media screen and (width < 520px) {
+  *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  html {
+      scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Noto Sans JP", sans-serif;
+    color: #334155;
+    background-color: #FAF9F6;
+  }
+
+  .main-visual {
+      display: flex;
+      position: relative;
+      height: 100vw;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #fcfaf5 0%, #f1f3f5 100%);
+  }
+
+  .mv-box {
+      display: flex;
+      max-width: 100%;
+  }
+
+  .scroll {
+    position: absolute;
+    right: 10%;
+    bottom: -10px;
+    z-index: 10;
+  }
+
+  .scroll-text {
+    color: #334155;
+    font-size: 2.5vw;
+    text-align: center;
+    transform: rotate(90deg);
+  }
+
+  .scroll-border {
+    position: relative;
+    top: 20px;
+    width: 100%;
+    height: 100px;
+    overflow: hidden;
+  }
+
+  .scroll-border::before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 40px;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #334155;
+    animation: scrollbar 2.0s ease-in-out infinite;
+    margin: auto;
+  }
+
+  @keyframes scrollbar {
+    0% {
+      height: 0;
+      top: 0;
+    }
+    30% {
+      height: 100%;
+    }
+    100% {
+      top: 100%;
+    }
+  }
+
+  .vertical-label {
+      display: none;
+  }
+
+  h2 {
+      font-size: 5.5vw;
+      line-height: 2;
+      white-space: pre-wrap;
+      font-family: 'Tenor Sans', serif;
+  }
+
+  .mv-sub {
+      line-height: 2.5;
+      font-size: 2.5vw;
+      letter-spacing: 0.4em;
+      color: #94A3B8;
+  }
+
+  .skill-box {
+      width: 70%;
+      margin-top: 7%;
+      margin-left: auto;
+      margin-right: auto;
+      margin-bottom: 15%;
+  }
+
+  h3 {
+      margin-bottom: 3%;
+      text-align: center;
+      font-size: 4vw;
+  }
+
+  .h3-decoration {
+      display: block;
+      line-height: 1.7;
+      font-family: 'Tenor Sans', serif;
+      font-size: 2.6vw;
+      color: #94A3B8;
+      letter-spacing: 0.1em;
+  }
+
+  .skill-container {
+      margin-top: 3%;
+      gap: 5%;
+  }
+
+  .skill-card {
+      width: 100%;
+      margin-top: 10%;
+      margin-left: auto;
+      margin-right: auto;
+  }
+
+  .skill-iconbox {
+      text-align: center;
+  }
+
+  .skill-container h4 {
+      text-align: center;
+      font-size: 3vw;
+      line-height: 3;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+  }
+
+  .skill-container p {
+      line-height: 1.7;
+      font-size: 2.7vw;
+  }
+
+  .design-work-box {
+      margin-bottom: 7%;
+  }
+
+  .works-inner {
+      width: 70%;
+      margin-top: 7%;
+      margin-left: auto;
+      margin-right: auto;
+  }
+
+  .works-container {
+
+      margin-top: 4%;
+      gap: 5%;
+  }
+
+  .works-card {
+      width: 100%;
+
+  }
+
+  .works-card a {
+      text-decoration: none;
+      color: #334155;
+  }
+
+  .works-card-img {
+      margin-bottom: 4%;
+      background-color: antiquewhite;
+      overflow: hidden;
+  }
+
+  .works-card-img img {
+      width: 100%;
+      vertical-align: bottom;
+      transition: 0.5s;
+  }
+
+  .works-card:hover img {
+      transform: scale(1.1,1.1);
+      transition: 0.5s;
+  }
+
+  .works-tags {
+      display: flex;
+      margin-bottom: 3%;
+      gap: 2%;
+      align-items: center;
+  }
+
+  .tag-status {
+      padding: 1% 2%;
+      border-radius: 8px;
+      font-size: 2.2vw;
+      background-color: #DDDACE;
+  }
+
+  .tag-category {
+      padding: 1%;
+      font-size: 2.2vw;
+  }
+
+  .works-card {
+      margin-bottom: 15%;
+  }
+
+  .works-card h4 {
+      font-size:  3vw;
+  }
+
+  .more-btn {
+      width: 30%;
+      margin-top: 4%;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 1%;
+      text-align: center;
+      border: 1px solid #334155;
+  }
+
+  .more-btn a {
+      display: block;
+      line-height: 2.4;
+      color: #334155;
+      transition: 0.5s;
+      text-decoration: none;
+  }
+
+  .more-btn a:hover {
+      background-color: #DDDACE;
+      transition: 0.5s;
+
+  }
+
+  .slide-box {
+      position: relative;
+      width: 100%;
+      height: 35vw;
+      margin-top: 10%;
+      overflow: hidden;
+  }
+
+  .slide-box:hover .image-frame {
+  	animation-play-state: paused;
+
+  }
+
+  .image-frame {
+      position: absolute;
+  	top: 0;
+      display: flex;
+      width: 918vw;
+  	height: 35vw;
+      animation: move 40s linear infinite;
+      transform: translateX(0vw);
+  }
+
+  @keyframes move {
+      100% {
+          transform: translateX(-459vw);
+      }
+  }
+
+  .image-frame div {
+      width: 50vw;
+      height: 35vw;
+  	margin-right: 1vw;
+  }
+
+  .image-frame div img {
+  	width: 100%;
+      height: 100%;
+  	border-radius: 1vw;
+      object-fit: cover;
+  }
+
+  .photography-box {
+      margin-top: 15%;
+      margin-bottom: 7%;
+  }
+
+  .photo-inner {
+      width: 70%;
+      margin-top: 7%;
+      margin-left: auto;
+      margin-right: auto;
+  }
+
+  .photo-container {
+      margin-top: 4%;
+  }
+
+  .photo-card {
+      width: 100%;margin-bottom: 7%;
+  }
+
+  .photo-card-img  img {
+      width: 100% ;
+  }
+
+  .photo-more {
+      width: 70%;
+      margin-top: 2%;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: right;
+      background-color: red;
+  }
+}
