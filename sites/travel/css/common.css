@@ -484,7 +484,7 @@
     display: block;
 
     text-decoration: none;
-    font-size: 1.5vw;
+    font-size: max(14px, 1.5vw);
     color: #FFF;
     font-weight: bold;
     transition: 0.5s;
@@ -520,7 +520,7 @@
   nav.NavMenu .main-ul .main-li a {
     text-decoration: none;
     color: #FFF;
-    font-size: 2vw;
+    font-size: max(14px, 2vw);
     font-weight: 500;
     transition: opacity 0.3s;
   }
@@ -635,13 +635,13 @@
 
   .insite-item_icon {
     margin-right: 1%;
-    font-size: 1.8vw;
+    font-size: max(14px, 1.8vw);
 
   }
 
   .insite-item_text{
 
-    font-size: 1.8vw;
+    font-size: max(14px, 1.8vw);
 
   }
 
@@ -672,7 +672,7 @@
     margin-bottom: 8%;
     text-decoration: none;
     color: var(--text-on-dark);
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
   }
 
   .footer-leftinner {
@@ -686,7 +686,7 @@
   .company-name {
     display: block;
     width: 20%;
-    font-size:  5vw;
+    font-size: max(14px, 5vw);
 
   }
 
@@ -695,7 +695,7 @@
     margin-left: auto;
     margin-right: auto;
     font-style: normal;
-    font-size: 2.1vw;
+    font-size: max(14px, 2.1vw);
   }
 
   .footer-sns {
@@ -706,7 +706,7 @@
       justify-content: center;
       gap: 10px;
       margin-top: 20px;
-      font-size: 5vw;
+      font-size: max(14px, 5vw);
   }
 
   .footer-link-group {
@@ -733,11 +733,11 @@
     margin-bottom: 2%;
     color: var(--color-accent);
     font-family: Noto_Serif_JP;
-    font-size: 2.3vw;
+    font-size: max(14px, 2.3vw);
   }
 
   .footer-link-title span {
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
   }
 
   .footer-link-list.col-3 {
@@ -755,12 +755,12 @@
     margin-bottom: 2%;
     color: var(--color-accent);
     font-family: Noto_Serif_JP;
-    font-size: 1.9vw;
+    font-size: max(14px, 1.9vw);
   }
 
   .footer-link-list {
     list-style: none;
-    font-size: 1.5vw;
+    font-size: max(14px, 1.5vw);
   }
 
   .footer-rightbox {
@@ -818,7 +818,7 @@
       line-height: 1.4;
       color: #333333;
       transition: 0.3s;
-      font-size: 1.4vw;
+      font-size: max(14px, 1.4vw);
   }
 
   .footer-navmenu ul li a:hover {
@@ -844,7 +844,7 @@
 
       color: #334155;
       border: 1px solid #334155;
-      font-size: 1.2vw;
+      font-size: max(14px, 1.2vw);
       justify-content: center;
       align-items: center;
       flex-direction: column;
@@ -930,7 +930,7 @@
     display: block;
 
     text-decoration: none;
-    font-size: 1.5vw;
+    font-size: max(14px, 1.5vw);
     color: #FFF;
     font-weight: bold;
     transition: 0.5s;
@@ -962,7 +962,7 @@
   nav.NavMenu .main-ul .main-li a {
     text-decoration: none;
     color: #FFF;
-    font-size: 2vw;
+    font-size: max(14px, 2vw);
     font-weight: 500;
     transition: opacity 0.3s;
   }
@@ -1116,13 +1116,13 @@
 
   .insite-item_icon {
     margin-right: 1%;
-    font-size: 1.8vw;
+    font-size: max(14px, 1.8vw);
 
   }
 
   .insite-item_text{
 
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
 
   }
 
@@ -1153,7 +1153,7 @@
     margin-bottom: 8%;
     text-decoration: none;
     color: var(--text-on-dark);
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
   }
 
   .footer-leftinner {
@@ -1167,7 +1167,7 @@
   .company-name {
     display: block;
     width: 20%;
-    font-size:  5vw;
+    font-size: max(14px, 5vw);
 
   }
 
@@ -1176,7 +1176,7 @@
     margin-left: auto;
     margin-right: auto;
     font-style: normal;
-    font-size: 2.1vw;
+    font-size: max(14px, 2.1vw);
   }
 
   .footer-sns {
@@ -1187,7 +1187,7 @@
       justify-content: center;
       gap: 10px;
       margin-top: 20px;
-      font-size: 5vw;
+      font-size: max(14px, 5vw);
   }
 
   .footer-link-group {
@@ -1214,11 +1214,11 @@
     margin-bottom: 2%;
     color: var(--color-accent);
     font-family: Noto_Serif_JP;
-    font-size: 2.3vw;
+    font-size: max(14px, 2.3vw);
   }
 
   .footer-link-title span {
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
   }
 
   .footer-link-list.col-3 {
@@ -1236,12 +1236,12 @@
     margin-bottom: 2%;
     color: var(--color-accent);
     font-family: Noto_Serif_JP;
-    font-size: 2.1vw;
+    font-size: max(14px, 2.1vw);
   }
 
   .footer-link-list {
     list-style: none;
-    font-size: 1.8vw;
+    font-size: max(14px, 1.8vw);
   }
 
   .footer-rightbox {
@@ -1298,7 +1298,7 @@
       line-height: 1.4;
       color: #333333;
       transition: 0.3s;
-      font-size: 1.7vw;
+      font-size: max(14px, 1.7vw);
   }
 
   .footer-navmenu ul li a:hover {
@@ -1311,7 +1311,7 @@
     margin-left: auto;
     margin-right: auto;
     color: var(--bg-primary);
-    font-size: 1.8vw;
+    font-size: max(14px, 1.8vw);
   }
 
   .top-btn {
@@ -1326,7 +1326,7 @@
 
       color: #334155;
       border: 1px solid #334155;
-      font-size: 1.2vw;
+      font-size: max(14px, 1.2vw);
       justify-content: center;
       align-items: center;
       flex-direction: column;

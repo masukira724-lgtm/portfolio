@@ -550,13 +550,13 @@
     padding-bottom: 3%;
     color: var(--text-on-dark);
     font-family: Noto_Serif_JP;
-    font-size: 2.0vw;
+    font-size: max(14px, 2.0vw);
 
   }
 
   .top-tour-text {
     margin: 3% 1%;
-    font-size: 1.7vw;
+    font-size: max(14px, 1.7vw);
     color: var(--text-on-dark);
     letter-spacing: 0,1em;
   }
@@ -618,7 +618,7 @@
     justify-content: space-between;
     margin-bottom: 6%;
     font-family: Noto_Serif_JP;
-    font-size: 2.0vw;
+    font-size: max(14px, 2.0vw);
   }
 
   .photo-title h2 {
@@ -704,7 +704,7 @@
   .theme-title {
     margin-bottom: 4%;
     font-family: Noto_Serif_JP;
-    font-size: 2.0vw;
+    font-size: max(14px, 2.0vw);
 
   }
 
@@ -923,7 +923,7 @@
     padding-bottom: 3%;
     color: var(--text-on-dark);
     font-family: Noto_Serif_JP;
-    font-size: 3.2vw;
+    font-size: max(14px, 3.2vw);
 
   }
 
@@ -932,7 +932,7 @@
     margin-left: 1%;
     margin-right: 1%;
     margin-bottom: 8%;
-    font-size: 3vw;
+    font-size: max(14px, 3vw);
     color: var(--text-on-dark);
     letter-spacing: 0,1em;
   }
@@ -995,7 +995,7 @@
     justify-content: space-between;
     margin-bottom: 6%;
     font-family: Noto_Serif_JP;
-    font-size: 3.0vw;
+    font-size: max(14px, 3.0vw);
   }
 
   .photo-title h2 {
@@ -1081,7 +1081,7 @@
   .theme-title {
     margin-bottom: 4%;
     font-family: Noto_Serif_JP;
-    font-size: 3.0vw;
+    font-size: max(14px, 3.0vw);
 
   }
 
