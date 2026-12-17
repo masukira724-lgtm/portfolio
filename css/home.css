@@ -355,12 +355,12 @@
       margin-right: 5vw;
       writing-mode: vertical-lr;
       letter-spacing: 0.5em;
-      font-size: 1.6vw;
+      font-size: max(14px, 1.6vw);
       color: rgb(148 163 184 / 50%);
   }
 
   h2 {
-      font-size: 4.5vw;
+      font-size: max(14px, 4.5vw);
       line-height: 1.8;
       white-space: pre-wrap;
       font-family: 'Tenor Sans', serif;
@@ -369,7 +369,7 @@
 
   .mv-sub {
       line-height: 3;
-      font-size: 1.4vw;
+      font-size: max(14px, 1.4vw);
       letter-spacing: 0.4em;
       color: #94A3B8;
   }
@@ -383,7 +383,7 @@
 
   .scroll-text {
     color: #334155;
-    font-size: 1.3vw;
+    font-size: max(14px, 1.3vw);
     text-align: center;
     transform: rotate(90deg);
   }
@@ -433,14 +433,14 @@
 
   h3 {
       text-align: center;
-      font-size: 2.5vw;
+      font-size: max(14px, 2.5vw);
   }
 
   .h3-decoration {
       display: block;
       line-height: 3;
       font-family: 'Tenor Sans', serif;
-      font-size: 1.4vw;
+      font-size: max(14px, 1.4vw);
       color: #94A3B8;
       letter-spacing: 0.1em;
   }
@@ -464,7 +464,7 @@
 
   .skill-container h4 {
       text-align: center;
-      font-size: 1.8vw;
+      font-size: max(14px, 1.8vw);
       line-height: 3;
       font-weight: 400;
       letter-spacing: 0.1em;
@@ -472,7 +472,7 @@
 
   .skill-container p {
       line-height: 1.7;
-      font-size: 1.5vw;
+      font-size: max(14px, 1.5vw);
   }
 
   .design-work-box {
@@ -527,17 +527,17 @@
       margin-bottom: 4%;
       padding: 1% 2%;
       border-radius: 30%;
-      font-size: 1.4vw;
+      font-size: max(14px, 1.4vw);
       background-color: #DDDACE;
   }
 
   .tag-category {
       padding: 2%;
-      font-size: 1.4vw;
+      font-size: max(14px, 1.4vw);
   }
 
   .works-card h4 {
-      font-size: 1.8vw;
+      font-size: max(14px, 1.8vw);
   }
 
   .more-btn {
@@ -554,7 +554,7 @@
       color: #334155;
       transition: 0.5s;
       text-decoration: none;
-      font-size: 2vw;
+      font-size: max(14px, 2vw);
   }
 
   .more-btn a:hover {
@@ -668,7 +668,7 @@
 
   .scroll-text {
     color: #334155;
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
     text-align: center;
     transform: rotate(90deg);
   }
@@ -713,7 +713,7 @@
   }
 
   h2 {
-      font-size: 5.5vw;
+      font-size: max(14px, 5.5vw);
       line-height: 2;
       white-space: pre-wrap;
       font-family: 'Tenor Sans', serif;
@@ -721,7 +721,7 @@
 
   .mv-sub {
       line-height: 2.5;
-      font-size: 2.5vw;
+      font-size: max(14px, 2.5vw);
       letter-spacing: 0.4em;
       color: #94A3B8;
   }
@@ -737,14 +737,14 @@
   h3 {
       margin-bottom: 3%;
       text-align: center;
-      font-size: 4vw;
+      font-size: max(14px, 4vw);
   }
 
   .h3-decoration {
       display: block;
       line-height: 1.7;
       font-family: 'Tenor Sans', serif;
-      font-size: 2.6vw;
+      font-size: max(14px, 2.6vw);
       color: #94A3B8;
       letter-spacing: 0.1em;
   }
@@ -767,7 +767,7 @@
 
   .skill-container h4 {
       text-align: center;
-      font-size: 3vw;
+      font-size: max(14px, 3vw);
       line-height: 3;
       font-weight: 400;
       letter-spacing: 0.1em;
@@ -775,7 +775,7 @@
 
   .skill-container p {
       line-height: 1.7;
-      font-size: 2.7vw;
+      font-size: max(14px, 2.7vw);
   }
 
   .design-work-box {
@@ -832,13 +832,13 @@
   .tag-status {
       padding: 1% 2%;
       border-radius: 8px;
-      font-size: 2.2vw;
+      font-size: max(14px, 2.2vw);
       background-color: #DDDACE;
   }
 
   .tag-category {
       padding: 1%;
-      font-size: 2.2vw;
+      font-size: max(14px, 2.2vw);
   }
 
   .works-card {
@@ -846,7 +846,7 @@
   }
 
   .works-card h4 {
-      font-size:  3vw;
+      font-size: max(14px, 3vw);
   }
 
   .more-btn {

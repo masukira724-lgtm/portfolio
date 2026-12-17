@@ -244,7 +244,7 @@
     display: block;
     line-height: 2;
     text-decoration: none;
-    font-size: 2.5vw;
+    font-size: max(14px, 2.5vw);
     color: #334155;
     font-weight: bold;
     transition: 0.5s;
@@ -357,7 +357,7 @@
   }
 
   .footer-contact-lead {
-      font-size: 2.7vw;
+      font-size: max(14px, 2.7vw);
   }
 
   .footer-contact-title {
@@ -370,7 +370,7 @@
   }
 
   .footer-contact-sub {
-      font-size: 2vw;
+      font-size: max(14px, 2vw);
   }
 
   .footer-contact-button {
@@ -378,7 +378,7 @@
       margin-top: 4%;
       margin-left: auto;
       margin-right: auto;
-      font-size: 2.3vw;
+      font-size: max(14px, 2.3vw);
   }
 
   .footer-contact-inner a {
@@ -464,7 +464,7 @@
       border-radius: 50%;
       color: #334155;
       border: 1px solid #334155;
-      font-size: 1.2vw;
+      font-size: max(14px, 1.2vw);
       justify-content: center;
       align-items: center;
       flex-direction: column;
@@ -522,7 +522,7 @@
     display: block;
     line-height: 2;
     text-decoration: none;
-    font-size: 4vw;
+    font-size: max(14px, 4vw);
     color: #334155;
     font-weight: bold;
     transition: 0.5s;
@@ -644,7 +644,7 @@
   }
 
   .footer-contact-sub {
-      font-size: 3vw;
+      font-size: max(14px, 3vw);
   }
 
   .footer-contact-button {
@@ -661,7 +661,7 @@
       border:  2px solid transparent;
 
       text-align: center;
-      font-size: 4vw;
+      font-size: max(14px, 4vw);
       line-height: 2.2;
       text-decoration: none;
       color: #8ca8c0;
@@ -738,7 +738,7 @@
       border-radius: 50%;
       color: #334155;
       border: 1px solid #334155;
-      font-size: 1.2vw;
+      font-size: max(14px, 1.2vw);
       justify-content: center;
       align-items: center;
       flex-direction: column;
@@ -776,4 +776,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid #577082; outline-offs
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+@media (width < 900px) {
+  .footer-contact-button { width: max(260px, 40%); max-width: 90%; }
+  .footer-flexbox { flex-wrap: wrap; gap: 16px; }
 }

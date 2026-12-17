@@ -302,13 +302,13 @@
       width: 90%;
       margin-left: auto;
       margin-right: auto;
-      font-size: 3.2vw;
+      font-size: max(14px, 3.2vw);
   }
 
   .h2-decoration {
       display: block;
       font-family: 'Tenor Sans', serif;
-      font-size: 1.8vw;
+      font-size: max(14px, 1.8vw);
       color: #94A3B8;
       letter-spacing: 0.1em;
   }
@@ -331,19 +331,19 @@
   }
 
   .profile-rigtht-box h4 {
-      font-size: 2vw;
+      font-size: max(14px, 2vw);
       font-weight: 600;
   }
 
   .profile-rigtht-box h4 span {
       margin-left: 1em;
-      font-size: 1.4vw;
+      font-size: max(14px, 1.4vw);
       color: #94A3B8;
   }
 
   .profile-job-title {
      line-height: 2;
-     font-size: 1.4vw;
+     font-size: max(14px, 1.4vw);
      color: #94A3B8;
   }
 
@@ -370,7 +370,7 @@
   }
 
   .profile-text p {
-      font-size: 1.5vw;
+      font-size: max(14px, 1.5vw);
       line-height: 1.8;
       margin-bottom: 20px;
       color: #333;
@@ -420,7 +420,7 @@
       line-height: 3;
       text-align: center;
       border: 1px solid #E0E0E0;
-      font-size: 1.5vw;
+      font-size: max(14px, 1.5vw);
   }
 
   .skill-bottombox {
@@ -459,7 +459,7 @@
       display: flex;
       width: 100%;
       align-items: flex-end;
-      font-size: 2vw;
+      font-size: max(14px, 2vw);
       margin-bottom: 3%;
       font-weight: 600;
 
@@ -468,7 +468,7 @@
   .strengths-contents h4 span {
       margin-right: 2%;
       font-family: 'Tenor Sans', serif;
-      font-size: 3vw;
+      font-size: max(14px, 3vw);
       line-height: 1;
       color: #94A3B8;
 
@@ -477,7 +477,7 @@
 
   .strengths-contents p {
       line-height: 1.8;
-      font-size: 1.5vw;
+      font-size: max(14px, 1.5vw);
   }
 
   .mystory-box {
@@ -499,14 +499,14 @@
   }
 
   h3 {
-      font-size: 2.5vw;
+      font-size: max(14px, 2.5vw);
   }
 
   .h3-decoration {
       display: block;
       margin-bottom: 2%;
       font-family: 'Tenor Sans', serif;
-      font-size: 1.4vw;
+      font-size: max(14px, 1.4vw);
       color: #94A3B8;
       letter-spacing: 0.1em;
 
@@ -546,7 +546,7 @@
   }
 
   .timeline-content h4 {
-      font-size: 2vw;
+      font-size: max(14px, 2vw);
       margin-bottom: 1%;
       font-weight: 600;
   }
@@ -555,7 +555,7 @@
       margin-top: 2%;
       margin-bottom: 6%;
       line-height: 1.7;
-      font-size: 1.5vw;
+      font-size: max(14px, 1.5vw);
   }
 }
 
@@ -582,13 +582,13 @@
       width: 90%;
       margin-left: auto;
       margin-right: auto;
-      font-size: 4vw;
+      font-size: max(14px, 4vw);
   }
 
   .h2-decoration {
       display: block;
       font-family: 'Tenor Sans', serif;
-      font-size: 3vw;
+      font-size: max(14px, 3vw);
       color: #94A3B8;
       letter-spacing: 0.1em;
   }
@@ -607,14 +607,14 @@
   }
 
   h3 {
-      font-size: 3.5vw;
+      font-size: max(14px, 3.5vw);
   }
 
   .h3-decoration {
       display: block;
       margin-bottom: 2%;
       font-family: 'Tenor Sans', serif;
-      font-size: 2.4vw;
+      font-size: max(14px, 2.4vw);
       color: #94A3B8;
       letter-spacing: 0.1em;
 
@@ -626,19 +626,19 @@
 
   .profile-rigtht-box h4 {
       margin-top: 8%;
-      font-size: 3.4vw;
+      font-size: max(14px, 3.4vw);
       font-weight: 600;
   }
 
   .profile-rigtht-box h4 span {
       margin-left: 1em;
-      font-size: 2.5vw;
+      font-size: max(14px, 2.5vw);
       color: #94A3B8;
   }
 
   .profile-job-title {
      line-height: 2;
-     font-size: 2.2vw;
+     font-size: max(14px, 2.2vw);
      color: #94A3B8;
   }
 
@@ -662,7 +662,7 @@
   }
 
   .profile-text p {
-      font-size: 2.7vw;
+      font-size: max(14px, 2.7vw);
       line-height: 1.8;
       margin-bottom: 20px;
       color: #333;
@@ -704,7 +704,7 @@
   }
 
   .skill-topbox p, .skill-bottombox p {
-      font-size: 2.7vw;
+      font-size: max(14px, 2.7vw);
   }
   .skill-topbox {
       margin-bottom: 2%;
@@ -716,7 +716,7 @@
       line-height: 3;
       text-align: center;
       border: 1px solid #E0E0E0;
-      font-size: 1vw;
+      font-size: max(14px, 1vw);
   }
 
   .skill-bottombox {
@@ -758,7 +758,7 @@
       display: flex;
       width: 100%;
       align-items: flex-end;
-      font-size: 3vw;
+      font-size: max(14px, 3vw);
       margin-bottom: 3%;
       font-weight: 600;
   }
@@ -766,7 +766,7 @@
   .strengths-contents h4 span {
       margin-right: 2%;
       font-family: 'Tenor Sans', serif;
-      font-size: 3.4vw;
+      font-size: max(14px, 3.4vw);
       line-height: 1;
       color: #94A3B8;
 
@@ -775,7 +775,7 @@
 
   .strengths-contents p {
       line-height: 1.8;
-      font-size: 2.5vw;
+      font-size: max(14px, 2.5vw);
   }
 
   .mystory-box {
@@ -833,7 +833,7 @@
   }
 
   .timeline-content h4 {
-      font-size: 3vw;
+      font-size: max(14px, 3vw);
       margin-bottom: 1%;
       font-weight: 600;
   }
@@ -842,6 +842,6 @@
       margin-top: 2%;
       margin-bottom: 6%;
       line-height: 1.7;
-      font-size:2.51vw;
+      font-size: max(14px, 2.51vw);
   }
 }
