@@ -2548,3 +2548,8 @@ footer {
   color: #fdfaf7;
 }
 }
+
+/* 2026-12-17 fix: keep wide tables inside small screens */
+@media (width < 520px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: .8rem; }
+}
