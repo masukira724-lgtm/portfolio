@@ -507,3 +507,7 @@ td {
   .reco-tour-list .container { flex-direction: column; gap: 20px; }
   .reco-tour-list .container .reco-item-box { width: 100%; margin: 0; }
 }
+
+/* 2026-12-17 fix: search panel heading contrast (detail) */
+.search-panel { color: #2C3333; }
+.search-panel h2 { color: #2C3333; }

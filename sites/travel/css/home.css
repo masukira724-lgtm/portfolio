@@ -1129,3 +1129,28 @@
     object-position: center top;
   }
 }
+
+/* 2026-12-17 fix: search panel heading contrast + alignment */
+.search-panel { color: #2C3333; }
+.search-panel .container { width: 80%; margin-left: auto; margin-right: auto; }
+.search-panel h2 {
+  color: #2C3333;
+  font-family: Noto_Serif_JP, serif;
+  font-size: 1.6rem;
+  letter-spacing: .12em;
+  margin-bottom: 32px;
+}
+@media (width < 900px) {
+  .search-panel .container { width: 90%; }
+  .search-panel h2 { font-size: 1.35rem; }
+}
+
+.search-panel .area-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.search-panel .area-card {
+  display: block; padding: 16px 10px; text-align: center; text-decoration: none;
+  color: #2C3333; border: 1px solid #d8d2c4; border-radius: 8px; background: #faf8f2;
+  font-size: .95rem; letter-spacing: .06em;
+}
+.search-panel .area-card:hover { border-color: #A2937D; background: #f3efe4; }
+@media (520px <= width < 900px) { .search-panel .area-list { grid-template-columns: repeat(3, 1fr); } }
+@media (width < 520px) { .search-panel .area-list { grid-template-columns: repeat(2, 1fr); } }

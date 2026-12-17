@@ -1357,3 +1357,11 @@
       transform: rotate(-45deg);
   }
 }
+
+/* 2026-12-17 fix: header readability over bright photos */
+header {
+  background: linear-gradient(to bottom, rgba(11,20,33,.72), rgba(11,20,33,.45));
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+nav.NavMenu .main-ul .main-li a, .main-a { text-shadow: 0 1px 6px rgba(0,0,0,.45); }
