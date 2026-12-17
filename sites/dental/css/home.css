@@ -1,0 +1,2175 @@
+@charset "UTF-8";
+
+@font-face { font-family: Noto_Sans_JP; src: url('../fonts/noto-sans-jp-medium.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: Zen_Kaku_Gothic_New; src: url('../fonts/zen-kaku-gothic-new-regular.woff2') format('woff2'); font-display: swap; }
+
+
+/* Desktop: original layout preserved. */
+@media screen and (min-width: 900px) {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: Noto_Sans_JP;
+    font-weight: 400;
+    background-color: #fdfaf7;
+    color: #474747;
+  }
+
+  header {
+    position: fixed;
+    top: 0;
+    display: flex;
+    width: 90%;
+    padding: 1% 5%;
+    background-color: rgba(255, 255, 255, 0.8);
+    z-index: 10;
+  }
+
+  h1 {
+    width: fit-content;
+  }
+
+  h1 a {
+    display: block;
+    line-height: 2;
+    text-decoration: none;
+    font-size: 1.5vw;
+    color: #577082;
+    transition: 0.5s;
+  }
+
+  nav {
+    width: 30%;
+    margin-left: auto;
+  }
+
+  nav ul {
+    display: flex;
+    list-style: none;
+    text-align: center;
+  }
+
+  nav ul li {
+    width: calc( 100% / 3);
+  }
+
+  nav ul a {
+    display: block;
+    line-height: 3;
+    text-align: center;
+    text-decoration: none;
+    color: #577082;
+    font-size: 1.2vw;
+    transition: 0.5s;
+  }
+
+  nav ul a:hover {
+    opacity: 0.6;
+    transition: 0.5s;
+  }
+
+  .contact-tel {
+    display: block;
+    width: 18%;
+    text-decoration: none;
+    margin-right: 1%;
+    padding: 0.5% 2%;
+    border-radius: 50px;
+    align-items: center;
+    color: #577082;
+    background-color: #F8F8F8;
+  }
+
+  .contact-tel:hover {
+    opacity: 0.6;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  .contact-tel_number {
+    display: flex;
+    align-items: end;
+  }
+
+  .tell-caption {
+    font-size: 0.9vw;
+  }
+
+  .num {
+    font-size: 1.5vw;
+    letter-spacing: 0.2em;
+  }
+
+  .num a {
+    display: block;
+    text-decoration: none;
+    color: #577082;
+  }
+
+  .tel_hours {
+    font-size: 1vw;
+    letter-spacing: 0.02em;
+  }
+
+  .contact-web {
+    display: flex;
+    width: 12%;
+    padding-bottom: 0.3em;
+    padding-left: 2%;
+    padding-right: 2%;
+    gap: 0.5em;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    border-radius: 50px;
+    font-size: 1.3vw;
+    align-items: center;
+    background-color: #577082;
+    color: #fdfaf7;
+  }
+
+  .contact-web a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    width: 100%;
+    height: 100%;
+    padding: 0.8em 0.6em;
+    text-decoration: none;
+    color: #fdfaf7;
+  }
+
+  .contact-web::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+
+    transform: skewX(-25deg);
+  }
+
+  .contact-web:hover::before {
+    left: 150%;
+    transition: left 0.6s;
+  }
+
+  .contact-web:hover {
+    background-color: #6a889d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  .main-visual {
+    display: flex;
+    height: 54vw;
+    margin-bottom: 8%;
+    background-image: url(../images/main.webp);
+    background-size: cover;
+    position: relative;
+    z-index: 0;
+  }
+
+  .main-visual::before{
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0,0,0,0.3);
+
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    content: ' ';
+    z-index: 1;
+  }
+
+  .mv-message-box {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .mv-message-box h2 {
+    white-space: pre-wrap;
+    line-height: 1.7;
+    font-size: 4vw;
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .sub-copy {
+    width: fit-content;
+    margin-top: 3vw;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    font-size: 1.6vw;
+    font-family: Zen_Kaku_Gothic_New;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .policy-secsion h2 {
+    margin-bottom: 5%;
+    text-align: center;
+    font-size: 2.3vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  .policy-parentbox {
+    display: flex;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+
+  }
+
+  .policy-leftbox {
+    width: 45%;
+    margin-right: 5%;
+  }
+
+  .policy-imagebox img {
+    width: 100%;
+    border-radius: 5%;
+  }
+
+  .policy-rightbox {
+    width: 50%;
+  }
+
+  .policy-rightbox h3 {
+    margin-bottom: 2%;
+    font-size: 1.6vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #474747;
+  }
+
+  .policy-rightbox p {
+    font-size: 1.1vw;
+    color: #474747;
+    line-height: 1.7;
+    letter-spacing: 0.1em;
+    text-align: justify;
+  }
+
+  .obsession-section {
+    margin-top: 6%;
+    padding-top: 6%;
+    padding-bottom: 8%;
+    background-color: #F3F4F5;
+  }
+
+  .obsession-section h2 {
+    margin-bottom: 4%;
+    text-align: center;
+    font-size: 2.3vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  .obsession-parentbox {
+    display: flex;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-between;
+  }
+
+  .obsession-flexbox {
+    width: 25%;
+    padding: 2%;
+    border-radius: 5%;
+    background-color: #fdfaf7;
+  }
+
+  .obsession-icon-box {
+    text-align: center;
+  }
+
+  .obsession-title {
+    text-align: center;
+    line-height: 3;
+    font-size: 1.4vw;
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 600;
+  }
+
+  .obsession-explanation {
+    line-height: 1.7;
+    font-weight: 200;
+    font-size: 1.2vw;
+  }
+
+  .equipment-section {
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 6%;
+    padding-bottom: 6%;
+    background-color: #fdfaf7;
+    background-image: url(../images/equipment_back.webp);
+    background-size: cover;
+    position: relative;
+    z-index: 0;
+  }
+
+  .equipment-section::after {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    opacity: 0.8;
+
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    content: ' ';
+    z-index: 1;
+  }
+
+  .mv-message-box {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .equipment-section h2 {
+    text-align: center;
+    font-size: 2vw;
+    color: #577082;
+    font-family: Zen_Kaku_Gothic_New;
+    position: relative;
+    z-index: 2;
+  }
+
+  .equipment-parentbox {
+    display: flex;
+    width: 80%;
+    margin-top: 5%;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .equipment-leftbox {
+    display: flex;
+    width: 47%;
+    margin-right: 3%;
+  }
+
+  .equipment-leftbox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  .equipment-rightbox {
+    width: 47%;
+    margin-left: 3%;
+    position: relative;
+    z-index: 2;
+  }
+
+  .equipment-rightbox h3 {
+    margin-bottom: 8%;
+    font-size: 1.8vw;
+    color: #474747;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .equipment-rightbox p {
+    margin-bottom: 8%;
+    font-size: 1.2vw;
+    line-height: 1.7;
+    text-align: justify;
+  }
+
+  .subimage-box {
+    display: flex;
+
+  }
+
+  .sub-left-image {
+    width: 45%;
+
+  }
+
+  .sub-right-image {
+    width: 45%;
+    margin-left: auto;
+  }
+
+  .subimage-box img {
+    display: flex;
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  .services-section {
+    padding-top: 6%;
+    padding-bottom: 8%;
+    background-color: #F3F4F5;
+  }
+
+  .services-section h2 {
+    text-align: center;
+    font-size: 2vw;
+    color: #577082;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .services-parentbox {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-between;
+  }
+
+  .services-flexbox {
+    width: 23.5%;
+    margin-top: 5%;
+    padding-top: 2%;
+    padding-bottom: 1%;
+    border-radius: 5%;
+    background-color: #fFF;
+  }
+
+  .services-icon-box {
+    text-align: center;
+  }
+
+  .services-title {
+    text-align: center;
+    line-height: 3;
+    font-size: 1.4vw;
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 600;
+
+  }
+
+  #access-section {
+    margin-top: 8%;
+    padding-bottom: 8%;
+  }
+
+  #access-section h2 {
+    margin-bottom: 5%;
+    text-align: center;
+    font-size: 2.3vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  iframe {
+    display: block;
+    width: 80%;
+    height: 20vw;
+    margin-top: 5%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5%;
+    filter: grayscale(50%);
+  }
+
+  .access-parentbox {
+    display: flex;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .access-leftbox {
+    width: 48%;
+    margin-right: 2%;
+  }
+
+  .clinic-name {
+    margin-bottom: 6%;
+    font-size: 2.3vw;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .contact-area {
+    display: flex;
+    margin-bottom: 5%;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  address p {
+    letter-spacing: 0.1em;
+    color: #577082;
+  }
+
+  .access-tel {
+    font-size: 2vw;
+    color: #577082;
+  }
+
+  .access-tel span {
+    font-size: 1vw;
+  }
+
+  .access-webbtn {
+    display: flex;
+    margin-left: auto;
+    padding-bottom: 0.3em;
+    padding-left: 5%;
+    padding-right: 5%;
+    gap: 1em;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    border-radius: 50px;
+    align-items: center;
+    background-color: #577082;
+    color: #fdfaf7;
+  }
+
+  .access-webbtn a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    width: 100%;
+    height: 100%;
+    padding: 0.8em 0.6em;
+    text-decoration: none;
+    font-size: 1.4vw;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .access-webbtn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+
+    transform: skewX(-25deg);
+  }
+
+  .access-webbtn:hover::before {
+    left: 150%;
+    transition: left 0.6s;
+  }
+
+  .contact-web:hover {
+    background-color: #6a889d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+    border: 1px solid #d6e8ed;
+  }
+
+  th {
+    background-color: #F3F4F5;
+    font-size: 1.4vw;
+    font-weight: 400;
+
+  }
+
+  th,td {
+    padding: 0.5em 1em;
+    border: 1px solid #eef6f8;
+    color: #577082;
+  }
+
+  table th:first-child {
+    text-align: left;
+  }
+
+  .closed-days {
+    margin-top: 1%;
+    text-align: right;
+    font-size: 1vw;
+  }
+
+  .reception-end {
+    display: block;
+    font-size: 1vw;
+  }
+
+  .access-rightbox {
+    width: 48%;
+    margin-left: 2%;
+  }
+
+  .access-rightbox img {
+    width: 100%;
+    vertical-align: bottom;
+  }
+
+  footer {
+    padding-top: 2%;
+    padding-bottom: 1%;
+    background-color: #577082;
+  }
+
+  .footer-flexbox {
+    width: 30%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .footer-flexbox ul {
+    display: flex;
+    list-style: none;
+  }
+
+  .footer-flexbox ul li {
+    width: calc( 100% / 3 );
+
+  }
+
+  .footer-flexbox ul li a {
+    display: block;
+    text-align: center;
+    line-height: 1.2;
+    text-decoration: none;
+    font-size: 1.3vw;
+    font-weight: Thin;
+    color: #fdfaf7;
+
+  }
+
+  .copy {
+    padding-top: 1%;
+    text-align: center;
+    color: #fdfaf7;
+  }
+}
+
+/* Tablet: original layout preserved. */
+@media screen and (520px <= width < 900px) {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: Noto_Sans_JP;
+    font-weight: 400;
+    background-color: #fdfaf7;
+    color: #474747;
+  }
+
+  header {
+    position: fixed;
+    top: 0;
+    display: flex;
+    width: 94%;
+    padding: 1% 3%;
+    background-color: rgba(255, 255, 255, 0.8);
+    z-index: 10;
+  }
+
+  h1 a {
+    display: block;
+    line-height: 2;
+    text-decoration: none;
+    font-size: 1.7vw;
+    color: #577082;
+    transition: 0.5s;
+  }
+
+  nav {
+    width: 30%;
+    margin-left: auto;
+  }
+
+  nav ul {
+    display: flex;
+    list-style: none;
+    text-align: center;
+  }
+
+  nav ul li {
+    width: calc( 100% / 3);
+  }
+
+  nav ul a {
+    display: block;
+    line-height: 3;
+    text-align: center;
+    text-decoration: none;
+    color: #577082;
+    font-size: 1.4vw;
+    transition: 0.5s;
+  }
+
+  nav ul a:hover {
+    opacity: 0.6;
+    transition: 0.5s;
+  }
+
+  .contact-tel {
+    display: flex;
+    padding-bottom: 0.3em;
+    padding-left: 2%;
+    padding-right: 2%;
+    border-radius: 50px;
+    align-items: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    color: #577082;
+    background-color: #F8F8F8;
+  }
+
+  .contact-tel:hover {
+    opacity: 0.6;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  .contact-tel_number {
+    display: flex;
+    align-items: center;
+  }
+
+  .tell-caption {
+    font-size: 1vw;
+  }
+
+  .num {
+    font-size: 1.6vw;
+    letter-spacing: 0.2em;
+  }
+
+  .num a {
+    display: block;
+    text-decoration: none;
+    color: #577082;
+  }
+
+  .tel_hours {
+    display: none;
+  }
+
+  .contact-web {
+    display: flex;
+    padding-bottom: 0.3em;
+    padding-left: 2%;
+    padding-right: 2%;
+    gap: 0.5em;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    border-radius: 50px;
+    align-items: center;
+    background-color: #577082;
+    color: #fdfaf7;
+  }
+
+  .contact-web a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    width: 100%;
+    height: 100%;
+    padding: 0.8em 0.6em;
+    text-decoration: none;
+    color: #fdfaf7;
+  }
+
+  .contact-web::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+
+    transform: skewX(-25deg);
+  }
+
+  .contact-web:hover::before {
+    left: 150%;
+    transition: left 0.6s;
+  }
+
+  .contact-web:hover {
+    background-color: #6a889d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  .main-visual {
+    display: flex;
+    height: 54vw;
+    margin-bottom: 8%;
+    background-image: url(../images/main.webp);
+    background-size: cover;
+    position: relative;
+    z-index: 0;
+  }
+
+  .main-visual::before{
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0,0,0,0.3);
+
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    content: ' ';
+    z-index: 1;
+  }
+
+  .mv-message-box {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .mv-message-box h2 {
+    white-space: pre-wrap;
+    line-height: 1.7;
+    font-size: 5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .sub-copy {
+    width: fit-content;
+    margin-top: 3vw;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    font-size: 2.5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .policy-secsion h2 {
+    margin-bottom: 5%;
+    text-align: center;
+    font-size: 3.5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  .policy-parentbox {
+    display: flex;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .policy-leftbox {
+    width: 45%;
+    margin-right: 5%;
+  }
+
+  .policy-imagebox img {
+    width: 100%;
+    border-radius: 5%;
+  }
+
+  .policy-rightbox {
+    width: 50%;
+  }
+
+  .policy-rightbox h3 {
+    margin-bottom: 2%;
+    font-size: 2.5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #474747;
+  }
+
+  .policy-rightbox p {
+    font-size: 1.6vw;
+    color: #474747;
+    line-height: 1.7;
+    letter-spacing: 0.1em;
+    text-align: justify;
+  }
+
+  .obsession-section {
+    margin-top: 6%;
+    padding-top: 6%;
+    padding-bottom: 8%;
+    background-color: #F3F4F5;
+  }
+
+  .obsession-section h2 {
+    margin-bottom: 4%;
+    text-align: center;
+    font-size: 3.5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  .obsession-parentbox {
+    display: flex;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-between;
+
+  }
+
+  .obsession-flexbox {
+    width: 25%;
+    padding: 2%;
+    border-radius: 5%;
+    background-color: #fdfaf7;
+  }
+
+  .obsession-icon-box {
+    text-align: center;
+  }
+
+  .obsession-title {
+    text-align: center;
+    line-height: 3;
+    font-size: 2.2vw;
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 600;
+  }
+
+  .obsession-explanation {
+    line-height: 1.7;
+    font-weight: 200;
+    font-size: 1.6vw;
+  }
+
+  .equipment-section {
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 6%;
+    padding-bottom: 6%;
+    background-color: #fdfaf7;
+  }
+
+  .equipment-section h2 {
+    text-align: center;
+    font-size: 3.5vw;
+    color: #577082;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .equipment-parentbox {
+    display: flex;
+    width: 80%;
+    margin-top: 5%;
+    margin-left: auto;
+    margin-right: auto;
+
+  }
+
+  .equipment-leftbox {
+    display: flex;
+    width: 47%;
+    margin-right: 3%;
+  }
+
+  .equipment-leftbox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  .equipment-rightbox {
+    width: 47%;
+    margin-left: 3%;
+  }
+
+  .equipment-rightbox h3 {
+    margin-bottom: 8%;
+    font-size: 2.5vw;
+    color: #474747;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .equipment-rightbox p {
+    margin-bottom: 8%;
+    font-size: 1.6vw;
+    line-height: 1.7;
+    text-align: justify;
+  }
+
+  .subimage-box {
+    display: flex;
+
+  }
+
+  .sub-left-image {
+    width: 45%;
+
+  }
+
+  .sub-right-image {
+    width: 45%;
+    margin-left: auto;
+  }
+
+  .subimage-box img {
+    display: flex;
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  .services-section {
+    padding-top: 6%;
+    padding-bottom: 8%;
+    background-color: #F3F4F5;
+  }
+
+  .services-section h2 {
+    text-align: center;
+    font-size: 3.5vw;
+    color: #577082;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .services-parentbox {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-between;
+  }
+
+  .services-flexbox {
+    width: 23.5%;
+    margin-top: 5%;
+    padding-top: 2%;
+    padding-bottom: 1%;
+    border-radius: 5%;
+    background-color: #fFF;
+  }
+
+  .services-icon-box {
+    text-align: center;
+  }
+
+  .services-title {
+    text-align: center;
+    line-height: 3;
+    font-size: 2.3vw;
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 600;
+
+  }
+
+  #access-section {
+    margin-top: 8%;
+    padding-bottom: 8%;
+  }
+
+  #access-section h2 {
+    margin-bottom: 5%;
+    text-align: center;
+    font-size: 3.5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  iframe {
+    display: block;
+    width: 80%;
+    height: 20vw;
+    margin-top: 5%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5%;
+    filter: grayscale(50%);
+  }
+
+  .access-parentbox {
+    display: flex;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .access-leftbox {
+    width: 48%;
+    margin-right: 2%;
+  }
+
+  .clinic-name {
+    margin-bottom: 6%;
+    font-size: 2.3vw;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .contact-area {
+    display: flex;
+    margin-bottom: 5%;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  address p {
+    letter-spacing: 0.1em;
+    color: #577082;
+  }
+
+  .access-tel {
+    margin-top: -3%;
+    font-size: 2vw;
+    color: #577082;
+  }
+
+  .access-tel span {
+    font-size: 1vw;
+  }
+
+  .access-webbtn {
+    display: flex;
+    margin-left: auto;
+    padding-bottom: 0.3em;
+    padding-left: 5%;
+    padding-right: 5%;
+    gap: 1em;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    border-radius: 50px;
+    align-items: center;
+    background-color: #577082;
+    color: #fdfaf7;
+  }
+
+  .access-webbtn a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    width: 100%;
+    height: 100%;
+    padding: 0.8em 0.6em;
+    text-decoration: none;
+    font-size: 1.4vw;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .access-webbtn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+
+    transform: skewX(-25deg);
+  }
+
+  .access-webbtn:hover::before {
+    left: 150%;
+    transition: left 0.6s;
+  }
+
+  .contact-web:hover {
+    background-color: #6a889d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+    border: 1px solid #d6e8ed;
+  }
+
+  th {
+    background-color: #F3F4F5;
+    font-size: 1.4vw;
+    font-weight: 400;
+
+  }
+
+  th,td {
+    padding: 0.5em 1em;
+    border: 1px solid #eef6f8;
+    color: #577082;
+  }
+
+  table th:first-child {
+    text-align: left;
+  }
+
+  .closed-days {
+    margin-top: 1%;
+    text-align: right;
+    font-size: 1vw;
+  }
+
+  .reception-end {
+    display: block;
+    font-size: 1vw;
+  }
+
+  .access-rightbox {
+    width: 48%;
+    margin-left: 2%;
+  }
+
+  .access-rightbox img {
+    width: 100%;
+    vertical-align: bottom;
+  }
+
+  footer {
+    padding-top: 2%;
+    padding-bottom: 1%;
+    background-color: #577082;
+  }
+
+  .footer-flexbox {
+    width: 30%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .footer-flexbox ul {
+    display: flex;
+    list-style: none;
+  }
+
+  .footer-flexbox ul li {
+    width: calc( 100% / 3 );
+
+  }
+
+  .footer-flexbox ul li a {
+    display: block;
+    text-align: center;
+    line-height: 1.2;
+    text-decoration: none;
+    font-size: 1.3vw;
+    font-weight: Thin;
+    color: #fdfaf7;
+
+  }
+
+  .copy {
+    padding-top: 1%;
+    text-align: center;
+    color: #fdfaf7;
+  }
+
+  #access-section {
+    margin-top: 8%;
+    padding-bottom: 8%;
+  }
+
+  #access-section h2 {
+    margin-bottom: 5%;
+    text-align: center;
+    font-size: 3.5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  iframe {
+    display: block;
+    width: 90%;
+    height: 20vw;
+    margin-top: 5%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5%;
+  }
+
+  .access-parentbox {
+    display: flex;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .access-leftbox {
+    width: 58%;
+    margin-right: 2%;
+  }
+
+  .clinic-name {
+    margin-bottom: 6%;
+    font-size: 2.8vw;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .contact-area {
+    display: flex;
+    margin-bottom: 5%;
+    align-items: center;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  address p {
+    letter-spacing: 0.1em;
+    color: #577082;
+  }
+
+  .access-tel {
+    font-size: 3vw;
+    color: #577082;
+  }
+
+  .access-tel span {
+    font-size: 1.4vw;
+  }
+
+  .access-webbtn {
+    display: flex;
+    margin-left: auto;
+    padding-bottom: 0.3em;
+    padding-left: 5%;
+    padding-right: 5%;
+    gap: 1em;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    border-radius: 50px;
+    align-items: center;
+    background-color: #577082;
+    color: #fdfaf7;
+  }
+
+  .access-webbtn a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    width: 100%;
+    height: 100%;
+    padding: 0.8em 0.6em;
+    text-decoration: none;
+    font-size: 1.6vw;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .access-webbtn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+
+    transform: skewX(-25deg);
+  }
+
+  .access-webbtn:hover::before {
+    left: 150%;
+    transition: left 0.6s;
+  }
+
+  .contact-web:hover {
+    background-color: #6a889d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+    border: 1px solid #d6e8ed;
+  }
+
+  th {
+    background-color: #F3F4F5;
+    font-size: 1.6vw;
+    font-weight: 400;
+
+  }
+
+  th,td {
+    padding: 0.5em 1em;
+    border: 1px solid #eef6f8;
+    color: #577082;
+  }
+
+  table th:first-child {
+    text-align: left;
+  }
+
+  .closed-days {
+    margin-top: 1%;
+    text-align: right;
+    font-size: 1.3vw;
+  }
+
+  .reception-end {
+    display: block;
+    font-size: 1.3vw;
+  }
+
+  .access-rightbox {
+    width: 38%;
+    margin-left: 2%;
+    display: flex;
+  }
+
+  .belongings-leftbox img {
+    width: 100%;
+
+  }
+
+  .access-rightbox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  footer {
+    padding-top: 2%;
+    padding-bottom: 1%;
+    background-color: #577082;
+  }
+
+  .footer-flexbox {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .footer-flexbox ul {
+    display: flex;
+    list-style: none;
+  }
+
+  .footer-flexbox ul li {
+    width: calc( 100% / 3 );
+
+  }
+
+  .footer-flexbox ul li a {
+    display: block;
+    text-align: center;
+    line-height: 1.2;
+    text-decoration: none;
+    font-size: 1.6vw;
+    font-weight: Thin;
+    color: #fdfaf7;
+
+  }
+
+  .copy {
+    padding-top: 1%;
+    text-align: center;
+    color: #fdfaf7;
+  }
+}
+
+/* Mobile: original layout preserved. */
+@media screen and (width < 520px) {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: Noto_Sans_JP;
+    font-weight: 400;
+    background-color: #fdfaf7;
+    color: #474747;
+  }
+
+  header {
+    display: none;
+  }
+
+  h1 a {
+    display: block;
+    line-height: 2;
+    text-decoration: none;
+    font-size: 1.5vw;
+    color: #577082;
+    transition: 0.5s;
+  }
+
+  nav {
+    width: 30%;
+    margin-left: auto;
+  }
+
+  nav ul {
+    display: flex;
+    list-style: none;
+    text-align: center;
+  }
+
+  nav ul li {
+    width: calc( 100% / 3);
+  }
+
+  nav ul a {
+    display: block;
+    line-height: 3;
+    text-align: center;
+    text-decoration: none;
+    color: #577082;
+    font-size: 1.2vw;
+    transition: 0.5s;
+  }
+
+  nav ul a:hover {
+    opacity: 0.6;
+    transition: 0.5s;
+  }
+
+  .contact-tel {
+    margin-right: 1%;
+    padding-top: 0.3em;
+    padding-bottom: 0.3em;
+    padding-left: 2%;
+    padding-right: 2%;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    color: #577082;
+    background-color: #F8F8F8;
+  }
+
+  .contact-tel a {
+    display: block;
+
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .contact-tel_number {
+    display: flex;
+    align-items: end;
+  }
+
+  .tell-caption {
+    font-size: 0.8vw;
+  }
+
+  .num {
+    font-size: 1.3vw;
+    letter-spacing: 0.2em;
+  }
+
+  .num a {
+    display: block;
+    text-decoration: none;
+    color: #577082;
+  }
+
+  .tel_hours {
+    font-size: 1vw;
+    letter-spacing: 0.02em;
+  }
+
+  .contact-web {
+    display: flex;
+    padding-bottom: 0.3em;
+    padding-left: 2%;
+    padding-right: 2%;
+    gap: 0.5em;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    border-radius: 50px;
+    align-items: center;
+    background-color: #577082;
+    color: #fdfaf7;
+  }
+
+  .contact-web a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    width: 100%;
+    height: 100%;
+    padding: 0.8em 0.6em;
+    text-decoration: none;
+    color: #fdfaf7;
+  }
+
+  .contact-web::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+
+    transform: skewX(-25deg);
+  }
+
+  .contact-web:hover::before {
+    left: 150%;
+    transition: left 0.6s;
+  }
+
+  .contact-web:hover {
+    background-color: #6a889d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  .main-visual {
+    display: flex;
+    height: 95vw;
+    margin-bottom: 8%;
+    background-image: url(../images/main.webp);
+    background-size: cover;
+    position: relative;
+    z-index: 0;
+  }
+
+  .main-visual::before{
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0,0,0,0.3);
+
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    content: ' ';
+    z-index: 1;
+  }
+
+  .mv-message-box {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .mv-message-box h2 {
+    white-space: pre-wrap;
+    line-height: 1.7;
+    font-size: 6vw;
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .sub-copy {
+    width: fit-content;
+    margin-top: 3vw;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    font-size: 3vw;
+    font-family: Zen_Kaku_Gothic_New;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .policy-secsion h2 {
+    margin-bottom: 5%;
+    text-align: center;
+    font-size: 5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  .policy-parentbox {
+    display: block;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .policy-leftbox {
+    display: none;
+  }
+
+  .policy-imagebox img {
+    width: 100%;
+    border-radius: 5%;
+  }
+
+  .policy-rightbox {
+    width: 100%;
+    text-align: center;
+  }
+
+  .policy-rightbox h3 {
+    margin-bottom: 2%;
+    font-size: 4vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #474747;
+  }
+
+  .policy-rightbox p {
+    font-size: 3vw;
+    text-align: justify;
+    color: #474747;
+    line-height: 1.7;
+    letter-spacing: 0.1em;
+  }
+
+  .obsession-section {
+    margin-top: 6%;
+    padding-top: 6%;
+    padding-bottom: 8%;
+    background-color: #F3F4F5;
+  }
+
+  .obsession-section h2 {
+    margin-bottom: 8%;
+    text-align: center;
+    font-size: 5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  .obsession-parentbox {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    align-items: center;
+    gap: 20px;
+    margin-left: auto;
+    margin-right: auto;
+
+  }
+
+  .obsession-flexbox {
+
+    margin-bottom: 20px;
+    padding: 5%;
+    border-radius: 5%;
+    background-color: #fdfaf7;
+  }
+
+  .obsession-icon-box {
+    text-align: center;
+  }
+
+  .obsession-title {
+    text-align: center;
+    line-height: 3;
+    font-size: 3.8vw;
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 600;
+  }
+
+  .obsession-explanation {
+    line-height: 1.7;
+    font-weight: 200;
+    font-size: 3vw;
+    letter-spacing: 0.08em;
+  }
+
+  .equipment-section {
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 6%;
+    padding-bottom: 6%;
+    background-color: #fdfaf7;
+  }
+
+  .equipment-section h2 {
+    text-align: center;
+    font-size: 5vw;
+    color: #577082;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .equipment-parentbox {
+    display: flex;
+    width: 80%;
+    margin-top: 8%;
+    margin-left: auto;
+    margin-right: auto;
+
+  }
+
+  .equipment-leftbox {
+    display: none;
+  }
+
+  .equipment-rightbox {
+    width: 100%;
+
+  }
+
+  .equipment-rightbox h3 {
+    margin-bottom: 6%;
+    text-align: center;
+    font-size: 4vw;
+    color: #474747;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .equipment-rightbox p {
+    margin-bottom: 8%;
+    font-size: 3vw;
+    line-height: 1.7;
+    text-align: justify;
+  }
+
+  .subimage-box {
+    display: flex;
+
+  }
+
+  .sub-left-image {
+    width: 45%;
+
+  }
+
+  .sub-right-image {
+    width: 45%;
+    margin-left: auto;
+  }
+
+  .subimage-box img {
+    display: flex;
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  .services-section {
+    padding-top: 6%;
+    padding-bottom: 8%;
+    background-color: #F3F4F5;
+  }
+
+  .services-section h2 {
+    text-align: center;
+    font-size: 5vw;
+    color: #577082;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .services-parentbox {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-between;
+  }
+
+  .services-flexbox {
+    width:  48%;
+    margin-top: 5%;
+    padding-top: 2%;
+    padding-bottom: 1%;
+    border-radius: 5%;
+    background-color: #fFF;
+  }
+
+  .services-icon-box {
+    text-align: center;
+  }
+
+  .services-title {
+    text-align: center;
+    line-height: 3;
+    font-size: 4vw;
+    font-family: Zen_Kaku_Gothic_New;
+    font-weight: 600;
+
+  }
+
+  #access-section {
+    margin-top: 8%;
+    padding-bottom: 8%;
+  }
+
+  #access-section h2 {
+    margin-bottom: 5%;
+    text-align: center;
+    font-size: 5vw;
+    font-family: Zen_Kaku_Gothic_New;
+    color: #577082;
+  }
+
+  iframe {
+    display: block;
+    width: 90%;
+    height: 25vw;
+    margin-top: 5%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5%;
+    filter: grayscale(50%);
+  }
+
+  .access-parentbox {
+    display: flex;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .access-leftbox {
+    width: 100%;
+  }
+
+  .clinic-name {
+    margin-bottom: 6%;
+    font-size: 4vw;
+    font-family: Zen_Kaku_Gothic_New;
+  }
+
+  .contact-area {
+    display: flex;
+    margin-bottom: 5%;
+    align-items: center;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  address p {
+    letter-spacing: 0.1em;
+    color: #577082;
+  }
+
+  .access-tel {
+    font-size: 4vw;
+    color: #577082;
+  }
+
+  .access-tel span {
+    font-size: 2.3vw;
+  }
+
+  .access-webbtn {
+    display: flex;
+    margin-left: auto;
+    padding-bottom: 0.3em;
+    padding-left: 5%;
+    padding-right: 5%;
+    gap: 1em;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    border-radius: 50px;
+    align-items: center;
+    background-color: #577082;
+    color: #fdfaf7;
+  }
+
+  .access-webbtn a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    width: 100%;
+    height: 100%;
+    padding: 0.4em 0.6em;
+    text-decoration: none;
+    font-size: 2.5vw;
+    letter-spacing: 0.1em;
+    color: #fdfaf7;
+  }
+
+  .access-webbtn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.4) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+
+    transform: skewX(-25deg);
+  }
+
+  .access-webbtn:hover::before {
+    left: 150%;
+    transition: left 0.6s;
+  }
+
+  .contact-web:hover {
+    background-color: #6a889d;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+    border: 1px solid #d6e8ed;
+  }
+
+  th {
+    background-color: #F3F4F5;
+    font-size: 3vw;
+    font-weight: 400;
+
+  }
+
+  th,td {
+    padding: 0.5em 1em;
+    border: 1px solid #eef6f8;
+    color: #577082;
+  }
+
+  table th:first-child {
+    text-align: left;
+  }
+
+  .closed-days {
+    margin-top: 1%;
+    text-align: right;
+    font-size: 2.3vw;
+    color: #577082;
+  }
+
+  .reception-end {
+    display: block;
+    font-size: 2vw;
+  }
+
+  .access-rightbox {
+   display: none;
+  }
+
+  footer {
+    padding-top: 2%;
+    padding-bottom: 1%;
+    background-color: #577082;
+  }
+
+  .footer-flexbox {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .footer-flexbox ul {
+    display: flex;
+    list-style: none;
+  }
+
+  .footer-flexbox ul li {
+    width: calc( 100% / 3 );
+
+  }
+
+  .footer-flexbox ul li a {
+    display: block;
+    text-align: center;
+    line-height: 1.2;
+    text-decoration: none;
+    font-size: 3vw;
+    font-weight: Thin;
+    color: #fdfaf7;
+
+  }
+
+  .copy {
+    padding-top: 1%;
+    text-align: center;
+    color: #fdfaf7;
+  }
+}

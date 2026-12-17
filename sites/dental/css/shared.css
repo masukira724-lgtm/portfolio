@@ -1,0 +1,15 @@
+/* Small shared fixes; original page layouts remain in home.css / first.css. */
+:where(img[width][height]) { height: auto; }
+.inline-icon { width: 1em; height: 1em; display: inline-block; flex-shrink: 0; vertical-align: -0.125em; }
+.demo-caption { padding: 1rem; text-align: center; font-size: 12px; line-height: 1.8; }
+.demo-caption a { color: #577082; }
+.demo-dialog { margin: auto; padding: 2rem; max-width: calc(100% - 5rem); border: 1px solid #577082; border-radius: 8px; color: #474747; background: #fdfaf7; }
+.demo-dialog h2 { font-size: 1.1rem; margin: 0 0 1rem; }
+.demo-dialog p { font-size: 1rem; line-height: 1.8; }
+.demo-dialog button { margin-top: 1rem; padding: .5rem 1.5rem; border: 0; border-radius: 4px; background: #577082; color: white; cursor: pointer; }
+.demo-dialog::backdrop { background: #0006; }
+a:focus-visible, button:focus-visible { outline: 2px solid #577082; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
